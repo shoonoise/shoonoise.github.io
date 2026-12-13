@@ -1,14 +1,4 @@
 (() => {
-  const themePicker = document.querySelector('.theme-picker');
-  const themeControl = themePicker.querySelector('select');
-  if (window.siteTheme) {
-    const syncThemeControl = () => { themeControl.value = window.siteTheme.preference; };
-    syncThemeControl();
-    themePicker.hidden = false;
-    addEventListener('site:themechange', syncThemeControl);
-    themeControl.addEventListener('change', () => window.siteTheme.setPreference(themeControl.value));
-  }
-
   const links = [...document.querySelectorAll('.sections a')];
   const sections = links.map(link => document.querySelector(link.hash));
   let scheduled = false;

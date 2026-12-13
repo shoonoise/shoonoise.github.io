@@ -10,22 +10,30 @@
     document.documentElement.dataset.theme = preference === 'system'
       ? (system.matches ? 'dark' : 'light') : preference;
   };
-  window.siteTheme = {
-    get preference() { return preference; },
-    setPreference(next) {
-      preference = ['light', 'dark'].includes(next) ? next : 'system';
-      try {
-        if (preference === 'system') localStorage.removeItem('homepage-theme');
-        else localStorage.setItem('homepage-theme', preference);
-      } catch { /* The selected mode still works for the current page. */ }
-      apply();
-      dispatchEvent(new Event('site:themechange'));
-    },
+  let toggle;
+  const syncToggle = () => {
+    toggle?.setAttribute('aria-pressed', String(document.documentElement.dataset.theme === 'dark'));
   };
+
   system.addEventListener('change', () => {
     if (preference !== 'system') return;
     apply();
-    dispatchEvent(new Event('site:themechange'));
+    syncToggle();
   });
   apply();
+
+  document.addEventListener('DOMContentLoaded', () => {
+    toggle = document.querySelector('.theme-picker');
+    if (!toggle) return;
+    syncToggle();
+    toggle.hidden = false;
+    toggle.addEventListener('click', () => {
+      preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+      try {
+        localStorage.setItem('homepage-theme', preference);
+      } catch { /* The selected mode still works for the current page. */ }
+      apply();
+      syncToggle();
+    });
+  });
 })();
