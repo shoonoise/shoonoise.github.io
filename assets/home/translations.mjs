@@ -67,7 +67,7 @@ export const translations = {
     "years.current": "2025–aujourd’hui",
     "highlights.temporal": "Accompagnement des équipes dans l’adoption de Temporal : support technique, bonnes pratiques et présentations.",
     "highlights.ml": "Pilotage de la conception et de la réalisation de l’infrastructure ML au sein de l’équipe AI Research & Development de Wargaming.",
-    "talk.title": "Pare-feu chez Yandex — Next Hop 2018",
+    "talk.title": "Voir ma présentation : le pare-feu chez Yandex",
     "talk.summary": "Vidéo en russe. L’évolution du contrôle des accès des employés et de l’isolation des services dans les datacenters de Yandex, vers le filtrage sur les hôtes et la gestion automatisée des règles de pare-feu.",
     "highlights.training": "Conception et animation d’une formation Python pour les spécialistes QA de la Bourse de Moscou.",
     "links.email": "E-mail",
@@ -169,7 +169,8 @@ export const translations = {
     "ui.identity": "Prénom et pronoms",
     "identity.pronounsValue": "il/lui",
     "themeSystem": "Thème système",
-    "ui.theme": "Thème de couleur"
+    "ui.theme": "Thème de couleur",
+    "talk.speaker": "Intervenant à la conférence Yandex Next Hop 2018."
   },
   "ru": {
     "skip": "Перейти к содержимому",
@@ -223,7 +224,7 @@ export const translations = {
     "years.current": "2025–сейчас",
     "highlights.temporal": "Помогаю командам внедрять Temporal: техническая поддержка, лучшие практики и внутренние доклады.",
     "highlights.ml": "Руководил проектированием и разработкой ML-инфраструктуры в команде AI Research & Development в Wargaming.",
-    "talk.title": "Файрвол в Яндексе — Next Hop 2018",
+    "talk.title": "Смотреть мой доклад «Файрвол в Яндексе»",
     "talk.summary": "О том, как в Яндексе развивались контроль доступа сотрудников и изоляция сервисов в дата-центрах: переход к фильтрации на хостах и автоматизированному управлению правилами файрвола.",
     "highlights.training": "Разработал и провёл курс Python для QA-специалистов Московской биржи.",
     "links.email": "Почта",
@@ -325,6 +326,7 @@ export const translations = {
     "ui.identity": "Имя и местоимения",
     "identity.pronounsValue": "он/его",
     "themeSystem": "Системная тема",
-    "ui.theme": "Цветовая тема"
+    "ui.theme": "Цветовая тема",
+    "talk.speaker": "Докладчик на конференции Yandex Next Hop 2018."
   }
 };

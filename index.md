@@ -66,7 +66,7 @@ In progress
 
 - Lead Temporal adoption across teams through technical support, best practices, and tech talks.
 - Led ML infrastructure design and implementation in Wargaming’s AI Research & Development team.
-- [Firewall at Yandex — Next Hop 2018](https://youtu.be/EM2HwYBcNzk). Recording in Russian. How Yandex evolved employee access control and data-centre isolation, moving to host-based filtering and automated firewall-rule management.
+- Speaker at Yandex Next Hop 2018. [Watch my talk: Firewall at Yandex](https://youtu.be/EM2HwYBcNzk). Recording in Russian. How Yandex evolved employee access control and data-centre isolation, moving to host-based filtering and automated firewall-rule management.
 - Designed and delivered Python training for QA specialists at Moscow Exchange.
 
 ## Links
