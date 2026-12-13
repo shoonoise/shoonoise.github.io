@@ -8,7 +8,7 @@ Paris, France · [avkushnarev+job@gmail.com](mailto:avkushnarev+job@gmail.com)
 
 ## Summary
 
-Software engineer with 15+ years of experience across diverse domains and roles, contributing throughout the software lifecycle, from requirements and system design to development and production operations. Python specialist with additional experience in Go, Ruby and JavaScript.
+I’m a software engineer with 15+ years of experience across domains and roles. I’ve worked across the software lifecycle, from requirements and system design to development and production operations. I specialize in Python and have also worked with Go, Ruby, and JavaScript.
 I value ownership, strong engineering practices, mentoring and knowledge sharing. I mentor engineers at work and outside it. My interests include building distributed systems, data platforms, machine learning infrastructure and AI-powered systems. My current focus is LLM-enabled automations, autonomous AI agents and AI-enabled development tools.
 
 ## Skills and languages
