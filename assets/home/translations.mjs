@@ -12,11 +12,11 @@ export const translations = {
     "ui.identity": "Name and pronouns",
     "identity.pronounsValue": "he/his",
     "copy.label": "for LLM",
-    "copy.aria": "Copy for LLM — English Markdown",
-    "copy.success": "English Markdown copied.",
-    "copy.title": "Copy Markdown (English)",
+    "copy.aria": "Copy for LLM",
+    "copy.success": "Markdown copied.",
+    "copy.title": "Copy Markdown",
     "copy.manual": "Automatic copying is unavailable here. Copy the selected Markdown below.",
-    "copy.content": "English Markdown content",
+    "copy.content": "Markdown content",
     "copy.select": "Select Markdown",
     "copy.close": "Close"
   },
@@ -174,13 +174,14 @@ export const translations = {
     "identity.pronounsValue": "il/lui",
     "talk.speaker": "Intervenant à la conférence Yandex Next Hop 2018.",
     "copy.label": "pour LLM",
-    "copy.aria": "Copier pour LLM — Markdown en anglais",
-    "copy.success": "Markdown en anglais copié.",
-    "copy.title": "Copier le Markdown (anglais)",
+    "copy.aria": "Copier pour LLM",
+    "copy.success": "Markdown copié.",
+    "copy.title": "Copier le Markdown",
     "copy.manual": "La copie automatique est indisponible ici. Copiez le Markdown sélectionné ci-dessous.",
-    "copy.content": "Contenu Markdown en anglais",
+    "copy.content": "Contenu Markdown",
     "copy.select": "Sélectionner le Markdown",
-    "copy.close": "Fermer"
+    "copy.close": "Fermer",
+    "links.emailMe": "M’écrire"
   },
   "ru": {
     "skip": "Перейти к содержимому",
@@ -336,12 +337,13 @@ export const translations = {
     "identity.pronounsValue": "он/его",
     "talk.speaker": "Докладчик на конференции Yandex Next Hop 2018.",
     "copy.label": "для LLM",
-    "copy.aria": "Копировать для LLM — Markdown на английском",
-    "copy.success": "Markdown на английском скопирован.",
-    "copy.title": "Копировать Markdown (на английском)",
+    "copy.aria": "Копировать для LLM",
+    "copy.success": "Markdown скопирован.",
+    "copy.title": "Копировать Markdown",
     "copy.manual": "Автоматическое копирование здесь недоступно. Скопируйте выделенный Markdown ниже.",
-    "copy.content": "Содержимое Markdown на английском",
+    "copy.content": "Содержимое Markdown",
     "copy.select": "Выделить Markdown",
-    "copy.close": "Закрыть"
+    "copy.close": "Закрыть",
+    "links.emailMe": "Написать мне"
   }
 };

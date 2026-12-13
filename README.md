@@ -32,4 +32,4 @@ GitHub Pages serves `/llms.txt`, `/index.md`, and `/cv/index.md` directly. Both 
 
 English HTML is the source. After editing it, run `python3 scripts/export-profile.py`; use `python3 scripts/export-profile.py --check` to verify the generated Markdown, guide and structured data stay in sync. Translations are in `assets/home/translations.mjs`.
 
-The top-right copy button labeled **for LLM** copies the English source Markdown for the current page (profile on the homepage, full CV on the CV page). Generated JSON embeds the same Markdown for an immediate clipboard write; no network request or LLM call is needed. A manual selection dialog is available if clipboard access is blocked.
+The top-right copy button labeled **for LLM** copies Markdown in the selected language (profile on the homepage, full CV on the CV page). The exporter uses the website translations to generate and embed the Markdown for an immediate clipboard write; no network request or LLM call is needed. A manual selection dialog is available if clipboard access is blocked.

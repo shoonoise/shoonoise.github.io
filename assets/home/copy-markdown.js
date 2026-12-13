@@ -3,16 +3,17 @@
   const data = document.querySelector('#llm-copy-data');
   if (!button || !data) return;
 
-  const markdown = JSON.parse(data.textContent);
+  const markdownByLanguage = JSON.parse(data.textContent);
   const status = document.querySelector('#copy-status');
   const dialog = document.querySelector('#copy-markdown-dialog');
   const field = dialog.querySelector('textarea');
   let resetStatus;
-  field.value = markdown;
   button.hidden = false;
 
   const translate = (key, fallback) => window.siteLanguage?.translate(key, fallback) || fallback;
-  const showManualCopy = () => {
+  const showManualCopy = (markdown, language) => {
+    field.value = markdown;
+    field.lang = language;
     status.textContent = '';
     dialog.showModal();
     field.focus();
@@ -20,15 +21,18 @@
   };
 
   button.addEventListener('click', async () => {
+    const language = document.documentElement.lang;
+    const markdown = markdownByLanguage[language];
     clearTimeout(resetStatus);
-    if (!navigator.clipboard?.writeText) return showManualCopy();
+    if (!navigator.clipboard?.writeText) return showManualCopy(markdown, language);
     button.disabled = true;
     try {
       await navigator.clipboard.writeText(markdown);
-      status.textContent = translate('copy.success', 'English Markdown copied.');
+      if (document.documentElement.lang !== language) return;
+      status.textContent = translate('copy.success', 'Markdown copied.');
       resetStatus = setTimeout(() => { status.textContent = ''; }, 3000);
     } catch {
-      showManualCopy();
+      if (document.documentElement.lang === language) showManualCopy(markdown, language);
     } finally {
       button.disabled = false;
     }
