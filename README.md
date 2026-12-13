@@ -8,9 +8,11 @@ A small, buildless GitHub Pages site. Plain HTML, CSS, and a little JavaScript f
 - `cv/index.html`: separate CV page reproducing the October 9 CV content; update this alongside the PDF.
 - `assets/home/style.css`: theme tokens, typography and responsive layout.
 - `assets/home/cv.pdf`: downloadable CV.
-- `assets/home/theme.js` and `navigation.js`: optional progressive enhancements.
+- `assets/home/theme.js`, `navigation.js`, and `scrolling.js`: optional progressive enhancements.
 
 Preview with `python3 -m http.server 8765` and open `http://localhost:8765`.
+
+Wheel momentum uses [Lenis 1.3.30](https://github.com/darkroomengineering/lenis/releases/tag/v1.3.30), served locally under `assets/home/vendor/` with its MIT license. Touch, keyboard, and reduced-motion scrolling use the browser’s native behavior.
 
 GitHub Pages serves the root of `master`. Existing blog posts, archives, assets, feed and URLs are retained.
 
