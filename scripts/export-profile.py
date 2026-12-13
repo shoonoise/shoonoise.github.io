@@ -74,7 +74,8 @@ def export():
     for item in home.one(cls('highlights')).all(tag('li')):
         links = item.all(tag('a'))
         if links:
-            profile += [f'- [{text(links[0])}]({urljoin(BASE, links[0].attrs["href"])}). ' + text(item.one(cls('talk-summary')))]
+            speaker = text(item.one(lambda node: node.attrs.get('data-i18n') == 'talk.speaker'))
+            profile += [f'- {speaker} [{text(links[0])}]({urljoin(BASE, links[0].attrs["href"])}). ' + text(item.one(cls('talk-summary')))]
         else: profile += ['- ' + text(item)]
     profile += ['', '## Links', '', f'- [Full CV]({BASE}cv/index.md)', '- [GitHub](https://github.com/shoonoise)', '- [LinkedIn](https://www.linkedin.com/in/alexander-kushnarev)', f'- [Email: {email}](mailto:{email})', '']
 
