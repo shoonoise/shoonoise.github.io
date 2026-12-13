@@ -28,7 +28,8 @@
   --line:#354239;
   --focus:#d6edda;
   --name-idle:var(--text);
-  --name-foil:#ff428f 39%, #ff22ea 43%, #954fff 46%, #f6fcff 48.5%, #fff 49.5%, #00efff 51%, #3b72ff 54%, #af65ff 56%, #c7ff38 60%;
+  --name-aurora:#00bfb180 38%, #08eec3 42%, #58ffac 45%, #edfff4 47%, #35ff94 48.5%, #09cda3a0 52%, #20dfff50 56%;
+  --name-ribbon:#745bff80 38%, #b83bfc 43%, #8d62ff 46%, #5389ff 49%, #56effd 54%, #37ecb0 59%;
 }
 
 :root[data-theme="light"] {
@@ -40,7 +41,8 @@
   --line:#cbd4cc;
   --focus:#315c3d;
   --name-idle:#000;
-  --name-foil:#a7004e 39%, #c00093 43%, #5d10cb 46%, #6f38d4 48.5%, #028ea8 49.5%, #006b9d 51%, #2347ce 54%, #7800a9 56%, #527400 60%;
+  --name-aurora:#00644d80 38%, #00876b 42%, #008337 45%, #008768 47%, #007047 48.5%, #006b63a0 52%, #00729b60 56%;
+  --name-ribbon:#4326a380 38%, #7900a9 43%, #5a20ba 46%, #293fae 49%, #006885 54%, #006d5b 59%;
 }
 
 @media (prefers-color-scheme: light) {
@@ -53,7 +55,8 @@
   --line:#cbd4cc;
   --focus:#315c3d;
   --name-idle:#000;
-  --name-foil:#a7004e 39%, #c00093 43%, #5d10cb 46%, #6f38d4 48.5%, #028ea8 49.5%, #006b9d 51%, #2347ce 54%, #7800a9 56%, #527400 60%;
+  --name-aurora:#00644d80 38%, #00876b 42%, #008337 45%, #008768 47%, #007047 48.5%, #006b63a0 52%, #00729b60 56%;
+  --name-ribbon:#4326a380 38%, #7900a9 43%, #5a20ba 46%, #293fae 49%, #006885 54%, #006d5b 59%;
 }
 }
 
@@ -744,17 +747,20 @@ h3 {
 @media (prefers-reduced-motion: no-preference) and (forced-colors: none) {
   @supports ((background-clip: text) or (-webkit-background-clip: text)) {
     .chrome-name {
-      /* Both ends match the idle ink, so the colored band can travel fully out of view. */
-      background-image:linear-gradient(104deg, var(--name-idle) 35%, var(--name-foil), var(--name-idle) 65%);
-      background-size:340% 100%;
-      background-position:100% 50%;
+      /* The ribbons move at different speeds over a stationary layer of plain ink. */
+      background-image:
+        linear-gradient(104deg, transparent 34%, var(--name-aurora), transparent 65%),
+        linear-gradient(82deg, transparent 34%, var(--name-ribbon), transparent 66%),
+        linear-gradient(var(--name-idle), var(--name-idle));
+      background-size:380% 100%, 440% 100%, 100% 100%;
+      background-position:100% 50%, 100% 50%, 0 0;
       background-repeat:no-repeat;
       background-clip:text;
       -webkit-background-clip:text;
       -webkit-text-fill-color:transparent;
       box-decoration-break:clone;
       -webkit-box-decoration-break:clone;
-      animation:name-chrome-sheen 22s ease-in-out 10s infinite both;
+      animation:name-chrome-sheen 38s ease-in-out 10s infinite both;
     }
   }
 }
@@ -781,10 +787,10 @@ h3 {
 .work-preferences .tip-content, .cv-skills .tip-content { max-width: min(320px, 100%); }
 .tip-content::before { content: ''; position: absolute; left: 0; right: 0; bottom: 100%; height: 12px; }
 
-/* 6s outward + 6s return, then 10s still; first movement starts after 10s. */
+/* 14s outward and 14s back, then 10s resting. */
 @keyframes name-chrome-sheen {
-  0%, 54.545455%, 100% { background-position:100% 50%; }
-  27.272727% { background-position:0% 50%; }
+  0%, 73.684211%, 100% { background-position:100% 50%, 100% 50%, 0 0; }
+  36.842105% { background-position:0% 50%, 0% 50%, 0 0; }
 }
 
 .identity-details { position: relative; display: flex; flex-wrap: wrap; gap: 12px 28px; margin: 18px 0 0; font-size: 14px; line-height: 1.65; }
