@@ -20,6 +20,7 @@
   --accent:#b9d8bd;
   --line:#354239;
   --focus:#d6edda;
+  --name-idle:var(--text);
 }
 
 :root[data-theme="light"] {
@@ -30,6 +31,7 @@
   --accent:#315c3d;
   --line:#cbd4cc;
   --focus:#315c3d;
+  --name-idle:#000;
 }
 
 @media (prefers-color-scheme: light) {
@@ -41,6 +43,7 @@
   --accent:#315c3d;
   --line:#cbd4cc;
   --focus:#315c3d;
+  --name-idle:#000;
 }
 }
 
@@ -664,7 +667,7 @@ h3 {
 .notice-actions .notice-english { background: transparent; color: var(--text); border-color: transparent; padding-inline: 0; text-decoration: underline; text-underline-offset: 5px; }
 @supports ((background-clip: text) or (-webkit-background-clip: text)) {
   @media (forced-colors: none) {
-    .chrome-name { background-image: var(--chrome-ink); background-size: 280% 100%; background-repeat: no-repeat; background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+    .chrome-name { color: var(--name-idle); background-image: var(--chrome-ink); background-size: 280% 100%; background-repeat: no-repeat; background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: currentColor; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
   }
   @media (prefers-reduced-motion: no-preference) and (forced-colors: none) {
     .chrome-name { animation: name-chrome-sheen 22s ease-in-out 10s infinite both; }
@@ -694,9 +697,11 @@ h3 {
 
 /* 6s outward + 6s return, then 10s still; first movement starts after 10s. */
 @keyframes name-chrome-sheen {
-  0% { background-position: 100% 50%; }
-  27.272727% { background-position: 0% 50%; }
-  54.545455%, 100% { background-position: 100% 50%; }
+  0% { background-position: 100% 50%; -webkit-text-fill-color: currentColor; }
+  0.001% { background-position: 100% 50%; -webkit-text-fill-color: transparent; }
+  27.272727% { background-position: 0% 50%; -webkit-text-fill-color: transparent; }
+  54.545455% { background-position: 100% 50%; -webkit-text-fill-color: transparent; }
+  54.546455%, 100% { background-position: 100% 50%; -webkit-text-fill-color: currentColor; }
 }
 .chrome-name { background-position: 100% 50%; }
 
