@@ -1,9 +1,10 @@
 (() => {
-  const themeControl = document.querySelector('.theme-toggle');
+  const themePicker = document.querySelector('.theme-picker');
+  const themeControl = themePicker.querySelector('select');
   if (window.siteTheme) {
     const syncThemeControl = () => { themeControl.value = window.siteTheme.preference; };
     syncThemeControl();
-    themeControl.hidden = false;
+    themePicker.hidden = false;
     addEventListener('site:themechange', syncThemeControl);
     themeControl.addEventListener('change', () => window.siteTheme.setPreference(themeControl.value));
   }
