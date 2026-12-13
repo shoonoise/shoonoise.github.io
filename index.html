@@ -15,9 +15,12 @@
   <link rel="alternate" type="application/atom+xml" title="Blog archive feed" href="/atom.xml">
   <link rel="preload" href="/assets/home/fonts/IBMPlexMono-Regular.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="/assets/home/fonts/IBMPlexMono-SemiBold.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="/assets/home/style.css?v=bc73941ad4">
+  <link rel="stylesheet" href="/assets/home/vendor/lenis-1.3.30.css">
+  <link rel="stylesheet" href="/assets/home/style.css?v=fb721badff">
   <script src="/assets/home/theme.js?v=702b998291"></script>
-  <script type="module" src="/assets/home/language.mjs?v=cb246af9e5"></script>
+  <script type="module" src="/assets/home/language.mjs?v=a4f12f6081"></script>
+  <script src="/assets/home/vendor/lenis-1.3.30.min.js" defer></script>
+  <script src="/assets/home/scrolling.js?v=8b50c91e5f" defer></script>
   <script src="/assets/home/navigation.js?v=99601c4bf7" defer></script>
   <script src="/assets/home/copy-markdown.js?v=f3fa24882d" defer></script>
   <link rel="alternate" type="text/markdown" href="/index.md">
@@ -110,8 +113,8 @@
         <p class="summary"><strong data-i18n="intro.summary.experience">15+ years</strong><span data-i18n="intro.summary.before-python"> across software engineering, from system design to production operations. </span><strong data-i18n="intro.summary.python">Python specialist</strong><span data-i18n="intro.summary.before-automation">, focused on </span><em data-i18n="intro.summary.automation">autonomous agents, LLM-enabled automations</em><span data-i18n="intro.summary.after">, and better tools for engineers. I mentor engineers at work and outside it.</span></p>
         <dl class="work-preferences">
           <div><dt><span data-i18n="work.location">Location</span></dt><dd><span data-i18n="work.locationValue">Paris, France. Authorized to work in France.</span></dd></div>
-          <div><dt><span data-i18n="work.setup">Work setup</span></dt><dd><span data-i18n="work.setupValue">Hybrid, or remote with an established remote culture. Fully on-site is possible, but less preferred.</span></dd></div>
-          <div><dt><span data-i18n="work.language">Working language</span></dt><dd><span><span data-i18n="work.english">English.</span></span> <span class="with-tip"><span class="tip-trigger" tabindex="0" aria-describedby="home-french-note"><span data-i18n="work.french">French (A2, learning)</span></span><span id="home-french-note" class="tip-content" role="tooltip"><span data-i18n="work.frenchTip">I’m learning French at A2 level and am not yet ready for a French-only work environment.</span></span></span></dd></div>
+          <div><dt><span data-i18n="work.setup">Work setup</span></dt><dd><strong data-i18n="work.setupMode">Hybrid</strong><span data-i18n="work.setupDetails">, or remote with an established remote culture. Fully on-site is possible, but less preferred.</span></dd></div>
+          <div><dt><span data-i18n="work.language">Working language</span></dt><dd><strong data-i18n="work.english">English.</strong> <span class="with-tip"><span class="tip-trigger" tabindex="0" aria-describedby="home-french-note"><span data-i18n="work.french">French (A2, learning)</span></span><span id="home-french-note" class="tip-content" role="tooltip"><span data-i18n="work.frenchTip">I’m learning French at A2 level and am not yet ready for a French-only work environment.</span></span></span></dd></div>
           <div><dt><span data-i18n="work.contract">Contract</span></dt><dd><strong data-i18n="work.contractValue.cdi">CDI only.</strong><span data-i18n="work.contractValue.after"> EOR employment is welcome.</span></dd></div>
           <div><dt><span data-i18n="work.domains">Domains</span></dt><dd><span data-i18n="work.domainsValue">AI · DevEx · ML · Infrastructure</span></dd></div>
         </dl>
@@ -138,12 +141,12 @@
       </section>
       <section id="links" class="section" aria-labelledby="links-title">
         <h2 id="links-title"><span class="syntax" aria-hidden="true">## </span><span data-i18n="nav.links">Links</span></h2>
-        <ul class="link-list"><li><a href="https://github.com/shoonoise" rel="external">GitHub</a></li><li><a href="https://www.linkedin.com/in/alexander-kushnarev" rel="external">LinkedIn</a></li><li><a href="mailto:avkushnarev+job@gmail.com"><span data-i18n="links.email">Email</span></a></li><li><a href="/cv/"><span data-i18n="nav.cv">CV</span></a></li><li><a href="/blog/archives/"><span data-i18n="links.archive">Blog archive</span></a></li></ul>
+        <ul class="link-list"><li><a href="https://github.com/shoonoise" rel="external">GitHub</a></li><li><a href="https://www.linkedin.com/in/alexander-kushnarev" rel="external">LinkedIn</a></li><li><a href="mailto:avkushnarev+job@gmail.com"><span data-i18n="links.email">Email</span></a></li><li><a href="/cv/"><span data-i18n="nav.cv">CV</span></a></li><li><a href="/blog/archives/"><span data-i18n="links.archive">Blog archive (in Russian)</span></a></li></ul>
       </section>
     </main>
   </div>
   <footer class="footer shell"><span>Aleksandr Kushnarev</span><span><span data-i18n="footer">Built to stay simple.</span></span></footer>
-  <dialog class="language-notice" id="language-notice" aria-labelledby="language-notice-title" aria-describedby="language-notice-body"><h2 id="language-notice-title"></h2><p id="language-notice-body"></p><div class="notice-actions"><button type="button" class="notice-continue" id="language-notice-continue"></button><button type="button" class="notice-english" id="language-notice-english"></button></div></dialog>
-  <dialog id="copy-markdown-dialog" class="copy-dialog" aria-labelledby="copy-markdown-title" aria-describedby="copy-markdown-description"><h2 id="copy-markdown-title"><span data-i18n="copy.title">Copy Markdown</span></h2><p id="copy-markdown-description"><span data-i18n="copy.manual">Automatic copying is unavailable here. Copy the selected Markdown below.</span></p><textarea readonly lang="en" spellcheck="false" aria-label="Markdown content" data-i18n-aria-label="copy.content"></textarea><div class="notice-actions"><button type="button" data-copy-select><span data-i18n="copy.select">Select Markdown</span></button><button type="button" data-copy-close><span data-i18n="copy.close">Close</span></button></div></dialog>
+  <dialog data-lenis-prevent class="language-notice" id="language-notice" aria-labelledby="language-notice-title" aria-describedby="language-notice-body"><h2 id="language-notice-title"></h2><p id="language-notice-body"></p><div class="notice-actions"><button type="button" class="notice-continue" id="language-notice-continue"></button><button type="button" class="notice-english" id="language-notice-english"></button></div></dialog>
+  <dialog data-lenis-prevent id="copy-markdown-dialog" class="copy-dialog" aria-labelledby="copy-markdown-title" aria-describedby="copy-markdown-description"><h2 id="copy-markdown-title"><span data-i18n="copy.title">Copy Markdown</span></h2><p id="copy-markdown-description"><span data-i18n="copy.manual">Automatic copying is unavailable here. Copy the selected Markdown below.</span></p><textarea readonly lang="en" spellcheck="false" aria-label="Markdown content" data-i18n-aria-label="copy.content"></textarea><div class="notice-actions"><button type="button" data-copy-select><span data-i18n="copy.select">Select Markdown</span></button><button type="button" data-copy-close><span data-i18n="copy.close">Close</span></button></div></dialog>
 </body>
 </html>

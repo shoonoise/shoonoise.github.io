@@ -10,9 +10,12 @@
   <link rel="icon" href="data:,">
   <link rel="preload" href="/assets/home/fonts/IBMPlexMono-Regular.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="/assets/home/fonts/IBMPlexMono-SemiBold.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="/assets/home/style.css?v=bc73941ad4">
+  <link rel="stylesheet" href="/assets/home/vendor/lenis-1.3.30.css">
+  <link rel="stylesheet" href="/assets/home/style.css?v=fb721badff">
   <script src="/assets/home/theme.js?v=702b998291"></script>
-  <script type="module" src="/assets/home/language.mjs?v=cb246af9e5"></script>
+  <script type="module" src="/assets/home/language.mjs?v=a4f12f6081"></script>
+  <script src="/assets/home/vendor/lenis-1.3.30.min.js" defer></script>
+  <script src="/assets/home/scrolling.js?v=8b50c91e5f" defer></script>
   <script src="/assets/home/navigation.js?v=99601c4bf7" defer></script>
   <script src="/assets/home/copy-markdown.js?v=f3fa24882d" defer></script>
   <link rel="alternate" type="text/markdown" href="/cv/index.md">
@@ -144,7 +147,7 @@
     </main>
   </div>
   <footer class="footer shell"><span>Aleksandr Kushnarev</span><a href="/"><span data-i18n="nav.home">Homepage</span></a></footer>
-  <dialog class="language-notice" id="language-notice" aria-labelledby="language-notice-title" aria-describedby="language-notice-body"><h2 id="language-notice-title"></h2><p id="language-notice-body"></p><div class="notice-actions"><button type="button" class="notice-continue" id="language-notice-continue"></button><button type="button" class="notice-english" id="language-notice-english"></button></div></dialog>
-  <dialog id="copy-markdown-dialog" class="copy-dialog" aria-labelledby="copy-markdown-title" aria-describedby="copy-markdown-description"><h2 id="copy-markdown-title"><span data-i18n="copy.title">Copy Markdown</span></h2><p id="copy-markdown-description"><span data-i18n="copy.manual">Automatic copying is unavailable here. Copy the selected Markdown below.</span></p><textarea readonly lang="en" spellcheck="false" aria-label="Markdown content" data-i18n-aria-label="copy.content"></textarea><div class="notice-actions"><button type="button" data-copy-select><span data-i18n="copy.select">Select Markdown</span></button><button type="button" data-copy-close><span data-i18n="copy.close">Close</span></button></div></dialog>
+  <dialog data-lenis-prevent class="language-notice" id="language-notice" aria-labelledby="language-notice-title" aria-describedby="language-notice-body"><h2 id="language-notice-title"></h2><p id="language-notice-body"></p><div class="notice-actions"><button type="button" class="notice-continue" id="language-notice-continue"></button><button type="button" class="notice-english" id="language-notice-english"></button></div></dialog>
+  <dialog data-lenis-prevent id="copy-markdown-dialog" class="copy-dialog" aria-labelledby="copy-markdown-title" aria-describedby="copy-markdown-description"><h2 id="copy-markdown-title"><span data-i18n="copy.title">Copy Markdown</span></h2><p id="copy-markdown-description"><span data-i18n="copy.manual">Automatic copying is unavailable here. Copy the selected Markdown below.</span></p><textarea readonly lang="en" spellcheck="false" aria-label="Markdown content" data-i18n-aria-label="copy.content"></textarea><div class="notice-actions"><button type="button" data-copy-select><span data-i18n="copy.select">Select Markdown</span></button><button type="button" data-copy-close><span data-i18n="copy.close">Close</span></button></div></dialog>
 </body>
 </html>

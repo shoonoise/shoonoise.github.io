@@ -8,9 +8,11 @@ A small, buildless GitHub Pages site. Plain HTML, CSS, and a little JavaScript f
 - `cv/index.html`: separate CV page reproducing the October 9 CV content; update this alongside the PDF.
 - `assets/home/style.css`: theme tokens, typography and responsive layout.
 - `assets/home/cv.pdf`: downloadable CV.
-- `assets/home/theme.js` and `navigation.js`: optional progressive enhancements.
+- `assets/home/theme.js`, `navigation.js`, and `scrolling.js`: optional progressive enhancements.
 
 Preview with `python3 -m http.server 8765` and open `http://localhost:8765`.
+
+Wheel momentum uses [Lenis 1.3.30](https://github.com/darkroomengineering/lenis/releases/tag/v1.3.30), served locally under `assets/home/vendor/` with its MIT license. Touch, keyboard, and reduced-motion scrolling use the browser’s native behavior.
 
 GitHub Pages serves the root of `master`. Existing blog posts, archives, assets, feed and URLs are retained.
 
@@ -22,7 +24,7 @@ The new pages support English, French and Russian, including localized pronouns.
 - `assets/home/translations.mjs`: French/Russian copy and shared control labels. English page text is the fallback.
 - `index.html`: work preferences, employer projects, personal projects, mentoring and the Next Hop recording.
 
-The name is plain black in the light theme, or light text in the dark theme, while idle. After a 10-second initial pause, a neon chrome highlight sweeps left to right over 6 seconds, returns over 6 seconds, then rests for 10 seconds. The highlight blends into the idle text color at both ends of the sweep. Link chrome runs on interaction. Both honor reduced-motion preferences. Asset query versions are content hashes to prevent stale cached styling or scripts after publication.
+The name is plain black in the light theme, or light text in the dark theme, while idle. After a 10-second initial pause, two aurora ribbons sweep left to right over 14 seconds, return over 14 seconds, then rest for 10 seconds. The ribbons blend into the idle text color at both ends of the sweep. Link chrome runs on interaction. Both honor reduced-motion preferences. Asset query versions are content hashes to prevent stale cached styling or scripts after publication.
 
 The color theme follows the operating system by default, including changes while the page is open. The theme icon toggles between light and dark and saves the chosen theme. Without JavaScript, the CSS also follows the system.
 
