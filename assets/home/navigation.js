@@ -1,8 +1,11 @@
 (() => {
   const toggle = document.querySelector('.theme-toggle');
   const updateLabel = () => {
-    toggle.textContent = document.documentElement.dataset.theme === 'light' ? 'Dark theme' : 'Light theme';
+    const key = document.documentElement.dataset.theme === 'light' ? 'themeDark' : 'themeLight';
+    const fallback = key === 'themeDark' ? 'Dark theme' : 'Light theme';
+    toggle.textContent = window.siteLanguage?.translate(key, fallback) || fallback;
   };
+  addEventListener('site:languagechange', updateLabel);
   updateLabel();
   toggle.hidden = false;
   toggle.addEventListener('click', () => {

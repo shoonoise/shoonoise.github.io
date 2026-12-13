@@ -4,84 +4,141 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark light">
-  <title>CV — Alexandr Kushnarev</title>
-  <meta name="description" content="Alexandr Kushnarev's CV. Staff Software Engineer, Python & AI Engineering. Experience, skills, and education.">
+  <title>CV — Aleksandr Kushnarev</title>
+  <meta name="description" content="Aleksandr Kushnarev's CV. Staff Software Engineer, Python & AI Engineering. Experience, skills, and education.">
   <link rel="canonical" href="https://shoonoise.github.io/cv/">
   <link rel="icon" href="data:,">
   <link rel="preload" href="/assets/home/fonts/IBMPlexMono-Regular.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="/assets/home/fonts/IBMPlexMono-SemiBold.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="/assets/home/style.css">
+  <link rel="stylesheet" href="/assets/home/style.css?v=61f3f73a74">
   <script src="/assets/home/theme.js"></script>
-  <script src="/assets/home/navigation.js" defer></script>
+  <script type="module" src="/assets/home/language.mjs?v=fabdd5be31"></script>
+  <script src="/assets/home/navigation.js?v=37b4e9f031" defer></script>
+  <link rel="alternate" type="text/markdown" href="/cv/index.md">
+  <link rel="describedby" type="text/plain" href="/llms.txt">
+  <script type="application/ld+json" id="person-data">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://shoonoise.github.io/#person",
+  "name": "Aleksandr Kushnarev",
+  "givenName": "Aleksandr",
+  "familyName": "Kushnarev",
+  "alternateName": "Sasha Kushnarev",
+  "pronouns": "he/his",
+  "url": "https://shoonoise.github.io/",
+  "jobTitle": "Staff Software Engineer",
+  "email": "avkushnarev+job@gmail.com",
+  "description": "15+ years across software engineering, from system design to production operations. Python specialist, focused on autonomous agents, LLM-enabled automations, and better tools for engineers. I mentor engineers at work and outside it. Paris, France. Authorized to work in France. Hybrid, or remote with an established remote culture. Fully on-site is possible, but less preferred. English. French (A2, learning) CDI only. EOR employment is welcome. AI · DevEx · ML · Infrastructure",
+  "homeLocation": {
+    "@type": "Place",
+    "name": "Paris, France"
+  },
+  "sameAs": [
+    "https://github.com/shoonoise",
+    "https://www.linkedin.com/in/alexander-kushnarev"
+  ],
+  "knowsAbout": [
+    "AI engineering",
+    "Developer Experience",
+    "Machine Learning",
+    "Infrastructure",
+    "Python",
+    "Distributed Systems",
+    "Mentoring"
+  ],
+  "knowsLanguage": [
+    {
+      "@type": "Language",
+      "name": "English",
+      "alternateName": "en",
+      "description": "Professional working language."
+    },
+    {
+      "@type": "Language",
+      "name": "Russian",
+      "alternateName": "ru",
+      "description": "Native language."
+    },
+    {
+      "@type": "Language",
+      "name": "French",
+      "alternateName": "fr",
+      "description": "A2, learning. Not yet ready for a French-only work environment."
+    }
+  ]
+}
+  </script>
 </head>
-<body class="cv-page">
-  <a class="skip-link" href="#summary">Skip to content</a>
-  <header class="topbar shell"><a class="document-path" href="/"><span>shoonoise</span> / cv.md</a><button class="theme-toggle" type="button" hidden>Light theme</button></header>
+<body class="cv-page" data-page="cv">
+  <a class="skip-link" href="#summary"><span data-i18n="skip">Skip to content</span></a>
+  <header class="topbar shell"><a class="document-path" href="/"><span>shoonoise</span> / cv.md</a><div class="header-controls"><div class="language-switcher" role="group" aria-label="Website language" data-i18n-aria-label="ui.language" hidden><button type="button" class="language-button" data-language="en" lang="en" aria-label="English" aria-pressed="true">EN</button><button type="button" class="language-button" data-language="fr" lang="fr" aria-label="Français" aria-pressed="false">FR</button><button type="button" class="language-button" data-language="ru" lang="ru" aria-label="Русский" aria-pressed="false">RU</button></div><button class="theme-toggle" type="button" hidden>Light theme</button></div></header>
   <div class="layout shell">
-    <aside class="rail" aria-label="CV navigation">
-      <div class="identity"><p class="name">Alexandr Kushnarev</p><p>Curriculum vitae</p></div>
-      <nav class="sections" aria-label="Page sections"><a href="#summary" aria-current="location">Summary</a><a href="#skills">Skills &amp; languages</a><a href="#experience">Experience</a><a href="#education">Education</a></nav>
-      <nav class="profiles" aria-label="CV links"><a href="/">Homepage</a><a href="/assets/home/cv.pdf">Original PDF</a></nav>
+    <aside class="rail" aria-label="CV navigation" data-i18n-aria-label="nav.cvNavigation">
+      <div class="identity"><p><span data-i18n="cv.title">Curriculum vitae</span></p></div>
+      <nav class="sections" aria-label="Page sections" data-i18n-aria-label="nav.sections"><a href="#summary" aria-current="location"><span data-i18n="nav.summary">Summary</span></a><a href="#skills"><span data-i18n="nav.skills">Skills &amp; languages</span></a><a href="#experience"><span data-i18n="nav.experience">Experience</span></a><a href="#education"><span data-i18n="nav.education">Education</span></a></nav>
+      <nav class="profiles" aria-label="CV links" data-i18n-aria-label="nav.cvLinks"><a href="/"><span data-i18n="nav.home">Homepage</span></a><a href="/assets/home/cv.pdf"><span data-i18n="cv.original">Original PDF (EN)</span></a></nav>
     </aside>
     <main class="cv-document" id="content">
-      <header class="cv-header"><h1><span class="syntax" aria-hidden="true"># </span>Alexandr Kushnarev</h1><p class="cv-title">Staff Software Engineer | Python &amp; AI Engineering</p><ul class="cv-contact">
+      <header class="cv-header"><h1><span class="syntax" aria-hidden="true"># </span><span class="chrome-name">Aleksandr Kushnarev</span></h1><dl class="identity-details" aria-label="Name and pronouns" data-i18n-aria-label="ui.identity"><div><dt><span data-i18n="identity.preferred">Preferred name</span></dt><dd><span class="with-tip" data-tooltip-languages="en fr"><span class="tip-trigger" tabindex="0" aria-describedby="preferred-name-note"><span data-i18n="sasha">Sasha</span></span><span id="preferred-name-note" class="tip-content" role="tooltip"><span data-i18n="sashaTip">Sasha is pronounced roughly SAH-shuh, and Aleksandr ah-lyek-SAHN-dr. Sasha is a common Russian short form of Aleksandr, and the name I prefer to go by.</span></span></span></dd></div><div data-profile-field="pronouns"><dt><span data-i18n="identity.pronouns">Pronouns</span></dt><dd>he/his</dd></div></dl><p class="cv-title"><span data-i18n="cv.roleTitle">Staff Software Engineer | Python &amp; AI Engineering</span></p><ul class="cv-contact">
           <li>[Paris, FR]</li>
-          <li>[<a href="mailto:avkushnarev@gmail.com">avkushnarev@gmail.com</a>]</li>
+          <li>[<a href="mailto:avkushnarev+job@gmail.com">avkushnarev+job@gmail.com</a>]</li>
           <li>[<a href="https://www.linkedin.com/in/alexander-kushnarev/">https://www.linkedin.com/in/alexander-kushnarev/</a>]</li>
           <li>[<a href="https://github.com/shoonoise/">https://github.com/shoonoise/</a>]</li>
-        </ul><div class="cv-actions"><a href="/assets/home/cv.pdf" download="Alexandr_Kushnarev_CV.pdf">Download original PDF</a><a href="/">Homepage</a></div></header>
-      <section class="cv-section" id="summary" aria-labelledby="summary-title"><h2 id="summary-title"><span class="syntax" aria-hidden="true">## </span>Summary</h2><div class="cv-summary"><p>Software engineer with 15+ years of experience across diverse domains and roles, contributing throughout the software lifecycle, from requirements and system design to development and production operations. Python specialist with additional experience in Go, Ruby and JavaScript.</p><p>I value ownership, strong engineering practices, mentoring and knowledge sharing. My interests include building distributed systems, data platforms, machine learning infrastructure and AI-powered systems. My current focus is LLM-enabled automations, autonomous AI agents and AI-enabled development tools.</p></div></section>
-      <section class="cv-section" id="skills" aria-labelledby="skills-title"><h2 id="skills-title"><span class="syntax" aria-hidden="true">## </span>Skills &amp; Languages</h2><div class="cv-skills"><div><h3>Top Skills:</h3><p class="code-list"><code>Systems Design</code> <code>Distributed Systems</code> <code>AI-enabled Engineering</code></p><h3>Core Technologies:</h3><p class="code-list"><code>Python</code> <code>Go</code> <code>Ruby on Rails</code> <code>FastAPI</code> <code>Temporal</code> <code>MongoDB</code> <code>PostgreSQL</code> <code>Kafka</code> <code>Snowflake</code> <code>Docker</code></p></div><div><h3>Languages:</h3><ul>
-          <li>Russian (Native)</li>
-          <li>English (Professional)</li>
-          <li>French (Elementary)</li>
+        </ul><div class="cv-actions"><a href="/assets/home/cv.pdf" download="Aleksandr_Kushnarev_CV.pdf"><span data-i18n="cv.download">Download original PDF (EN)</span></a><a href="/"><span data-i18n="nav.home">Homepage</span></a></div></header>
+      <section class="cv-section" id="summary" aria-labelledby="summary-title"><h2 id="summary-title"><span class="syntax" aria-hidden="true">## </span><span data-i18n="nav.summary">Summary</span></h2><div class="cv-summary"><p><span data-i18n="cv.summary1">Software engineer with 15+ years of experience across diverse domains and roles, contributing throughout the software lifecycle, from requirements and system design to development and production operations. Python specialist with additional experience in Go, Ruby and JavaScript.</span></p><p><span data-i18n="cv.summary2">I value ownership, strong engineering practices, mentoring and knowledge sharing. I mentor engineers at work and outside it. My interests include building distributed systems, data platforms, machine learning infrastructure and AI-powered systems. My current focus is LLM-enabled automations, autonomous AI agents and AI-enabled development tools.</span></p></div></section>
+      <section class="cv-section" id="skills" aria-labelledby="skills-title"><h2 id="skills-title"><span class="syntax" aria-hidden="true">## </span><span data-i18n="cv.skillsTitle">Skills &amp; Languages</span></h2><div class="cv-skills"><div><h3><span data-i18n="cv.topSkills">Top Skills:</span></h3><p class="code-list"><code><span data-i18n="cv.systems">Systems Design</span></code> <code><span data-i18n="cv.distributed">Distributed Systems</span></code> <code><span data-i18n="cv.ai">AI-enabled Engineering</span></code></p><h3><span data-i18n="cv.core">Core Technologies:</span></h3><p class="code-list"><code>Python</code> <code>Go</code> <code>Ruby on Rails</code> <code>FastAPI</code> <code>Temporal</code> <code>MongoDB</code> <code>PostgreSQL</code> <code>Kafka</code> <code>Snowflake</code> <code>Docker</code></p></div><div><h3><span data-i18n="cv.languages">Languages:</span></h3><ul>
+          <li><span data-i18n="cv.russian">Russian (Native)</span></li>
+          <li><span data-i18n="cv.english">English (Professional)</span></li>
+          <li><span class="with-tip"><span class="tip-trigger" tabindex="0" aria-describedby="cv-french-note"><span data-i18n="work.french">French (A2, learning)</span></span><span id="cv-french-note" class="tip-content" role="tooltip"><span data-i18n="work.frenchTip">I’m learning French at A2 level and am not yet ready for a French-only work environment.</span></span></span></li>
         </ul></div></div></section>
-      <section class="cv-section" id="experience" aria-labelledby="experience-title"><h2 id="experience-title"><span class="syntax" aria-hidden="true">## </span>Experience</h2><article class="cv-role"><div class="cv-role-heading"><h3>Staff Software Engineer @ Hivebrite</h3><p class="cv-date">Mar 2025 - present</p></div><p class="cv-location">Paris</p><p class="cv-team">Platform tribe, Developer Experience &amp; Architecture squad</p><ul>
-          <li><strong>Autonomous AI agent:</strong> Designed and built a cloud-based autonomous AI agent for solving engineering tasks and running LLM-enabled automations, integrated with internal and external systems.</li>
-          <li><strong>Workflow automation platform:</strong> Designed and built the execution agent and backend for complex, multi-step workflows that enable community admins to automate back-office tasks.</li>
-          <li><strong>Temporal:</strong> Lead Temporal adoption across teams, guiding best practices, observability and workflow design through technical support and tech talks.</li>
-          <li><strong>Developer experience &amp; AI adoption:</strong> Champion AI-enabled development tools and improve engineering practices across teams through internal tooling, tech talks and demos.</li>
-          <li><strong>Orbiit:</strong> Developed the member-matching platform backend and own its integration.</li>
-          <li><strong>Data Enrichment:</strong> Researched AI-powered search for enriching member profile data.</li>
-        </ul><p class="tech-stack"><span>Tech stack:</span> <code>Go</code> <code>Python</code> <code>Ruby on Rails</code> <code>Temporal</code> <code>Kubernetes</code> <code>GCP</code> <code>AWS</code> <code>Claude Code</code></p></article>
-        <article class="cv-role"><div class="cv-role-heading"><h3>Senior Software Developer @ Zeta Global</h3><p class="cv-date">Jun 2022 - Mar 2025</p></div><p class="cv-location">Remote</p><p class="cv-team">Platform team</p><ul>
-          <li>Built and owned the clean room feature for a data marketing platform, from development through market launch.</li>
-          <li>Designed, developed and maintained components of a scalable Python data processing platform.</li>
-        </ul><p class="tech-stack"><span>Tech stack:</span> <code>Python</code> <code>Ruby on Rails</code> <code>Kafka</code> <code>Snowflake</code> <code>AWS</code> <code>Docker</code></p></article>
-        <article class="cv-role"><div class="cv-role-heading"><h3>Technical Lead @ Wargaming</h3><p class="cv-date">Sep 2020 - May 2022</p></div><p class="cv-location">Cyprus</p><p class="cv-team">AI Research &amp; Development</p><ul>
-          <li>Led the design and implementation of ML infrastructure, including pipelines, frameworks, visualization tools and data mining systems.</li>
-          <li>Guided technical decisions to align architecture with project objectives and long-term needs.</li>
-          <li>Conducted ML experiments to evaluate hypotheses.</li>
-        </ul><p class="tech-stack"><span>Tech stack:</span> <code>Python</code> <code>MongoDB</code> <code>Airflow</code> <code>NumPy</code> <code>Pandas</code></p></article>
-        <article class="cv-role"><div class="cv-role-heading"><h3>Senior Software Developer @ Wargaming</h3><p class="cv-date">Nov 2018 - Aug 2020</p></div><p class="cv-location">Cyprus</p><p class="cv-team">R&amp;D team</p><ul>
-          <li>Researched and prototyped Python backends for MMO games.</li>
-          <li>Explored and implemented ML applications to enhance gameplay.</li>
-        </ul><p class="tech-stack"><span>Tech stack:</span> <code>Python</code> <code>Docker</code> <code>Rust</code></p></article>
-        <article class="cv-role"><div class="cv-role-heading"><h3>Software Developer @ Yandex</h3><p class="cv-date">Feb 2014 - Nov 2018</p></div><p class="cv-location">Moscow, Russia</p><ul>
-          <li>Built Python backend services and CLI tools for monitoring, plus AngularJS interfaces for notifications and network operations.</li>
-          <li>Developed highly available network management systems and a Go-based firewall rule management service.</li>
-          <li>Extended Grafana with an authentication proxy, bug fixes and features, including upstream contributions.</li>
-          <li>Contributed to RackTables, a data center asset management system.</li>
-          <li>Presented Yandex&#x27;s internal network security system at a Yandex conference on networking and data center operations.</li>
-        </ul><p class="tech-stack"><span>Tech stack:</span> <code>Python</code> <code>Go</code> <code>JavaScript</code> <code>AngularJS</code> <code>PHP</code></p></article>
-        <article class="cv-role"><div class="cv-role-heading"><h3>Python Trainer &amp; Technical Consultant @ Moscow Exchange</h3><p class="cv-date">Apr 2015 - Oct 2015</p></div><p class="cv-location">Moscow, Russia</p><ul>
-          <li>Designed and delivered a Python course for QA specialists.</li>
-          <li>Audited the codebase and advised on code quality and engineering practices.</li>
+      <section class="cv-section" id="experience" aria-labelledby="experience-title"><h2 id="experience-title"><span class="syntax" aria-hidden="true">## </span><span data-i18n="nav.experience">Experience</span></h2><article class="cv-role"><div class="cv-role-heading"><h3><span data-i18n="cv.hive.role">Staff Software Engineer @ Hivebrite</span></h3><p class="cv-date"><span data-i18n="cv.hive.date">Mar 2025 - present</span></p></div><p class="cv-location"><span data-i18n="cv.paris">Paris</span></p><p class="cv-team"><span data-i18n="cv.hive.team">Platform tribe, Developer Experience &amp; Architecture squad</span></p><ul>
+          <li><strong><span data-i18n="cv.agentLabel">Autonomous AI agent:</span></strong> <span data-i18n="cv.agent">Designed and built a cloud-based autonomous AI agent for solving engineering tasks and running LLM-enabled automations, integrated with internal and external systems.</span></li>
+          <li><strong><span data-i18n="cv.workflowLabel">Workflow automation platform:</span></strong> <span data-i18n="cv.workflow">Designed and built the execution agent and backend for complex, multi-step workflows that enable community admins to automate back-office tasks.</span></li>
+          <li><strong>Temporal:</strong> <span data-i18n="cv.temporal">Lead Temporal adoption across teams, guiding best practices, observability and workflow design through technical support and tech talks.</span></li>
+          <li><strong><span data-i18n="cv.devexLabel">Developer experience &amp; AI adoption:</span></strong> <span data-i18n="cv.devex">Champion AI-enabled development tools and improve engineering practices across teams through internal tooling, tech talks and demos.</span></li>
+          <li><strong>Orbiit:</strong> <span data-i18n="cv.orbiit">Developed the member-matching platform backend and own its integration.</span></li>
+          <li><strong><span data-i18n="cv.enrichmentLabel">Data Enrichment:</span></strong> <span data-i18n="cv.enrichment">Researched AI-powered search for enriching member profile data.</span></li>
+        </ul><p class="tech-stack"><span><span data-i18n="cv.stack">Tech stack:</span></span> <code>Go</code> <code>Python</code> <code>Ruby on Rails</code> <code>Temporal</code> <code>Kubernetes</code> <code>GCP</code> <code>AWS</code> <code>Claude Code</code></p></article>
+        <article class="cv-role"><div class="cv-role-heading"><h3><span data-i18n="cv.zeta.role">Senior Software Developer @ Zeta Global</span></h3><p class="cv-date"><span data-i18n="cv.zeta.date">Jun 2022 - Mar 2025</span></p></div><p class="cv-location"><span data-i18n="cv.remote">Remote</span></p><p class="cv-team"><span data-i18n="cv.platform">Platform team</span></p><ul>
+          <li><span data-i18n="cv.clean">Built and owned the clean room feature for a data marketing platform, from development through market launch.</span></li>
+          <li><span data-i18n="cv.zeta.data">Designed, developed and maintained components of a scalable Python data processing platform.</span></li>
+        </ul><p class="tech-stack"><span><span data-i18n="cv.stack">Tech stack:</span></span> <code>Python</code> <code>Ruby on Rails</code> <code>Kafka</code> <code>Snowflake</code> <code>AWS</code> <code>Docker</code></p></article>
+        <article class="cv-role"><div class="cv-role-heading"><h3><span data-i18n="cv.wg.lead">Technical Lead @ Wargaming</span></h3><p class="cv-date"><span data-i18n="cv.wg.leadDate">Sep 2020 - May 2022</span></p></div><p class="cv-location"><span data-i18n="cv.cyprus">Cyprus</span></p><p class="cv-team"><span data-i18n="cv.wg.ai">AI Research &amp; Development</span></p><ul>
+          <li><span data-i18n="cv.wg.infrastructure">Led the design and implementation of ML infrastructure, including pipelines, frameworks, visualization tools and data mining systems.</span></li>
+          <li><span data-i18n="cv.wg.decisions">Guided technical decisions to align architecture with project objectives and long-term needs.</span></li>
+          <li><span data-i18n="cv.wg.experiments">Conducted ML experiments to evaluate hypotheses.</span></li>
+        </ul><p class="tech-stack"><span><span data-i18n="cv.stack">Tech stack:</span></span> <code>Python</code> <code>MongoDB</code> <code>Airflow</code> <code>NumPy</code> <code>Pandas</code></p></article>
+        <article class="cv-role"><div class="cv-role-heading"><h3><span data-i18n="cv.wg.senior">Senior Software Developer @ Wargaming</span></h3><p class="cv-date"><span data-i18n="cv.wg.seniorDate">Nov 2018 - Aug 2020</span></p></div><p class="cv-location"><span data-i18n="cv.cyprus">Cyprus</span></p><p class="cv-team"><span data-i18n="cv.wg.rd">R&amp;D team</span></p><ul>
+          <li><span data-i18n="cv.wg.backends">Researched and prototyped Python backends for MMO games.</span></li>
+          <li><span data-i18n="cv.wg.gameML">Explored and implemented ML applications to enhance gameplay.</span></li>
+        </ul><p class="tech-stack"><span><span data-i18n="cv.stack">Tech stack:</span></span> <code>Python</code> <code>Docker</code> <code>Rust</code></p></article>
+        <article class="cv-role"><div class="cv-role-heading"><h3><span data-i18n="cv.yandex.role">Software Developer @ Yandex</span></h3><p class="cv-date"><span data-i18n="cv.yandex.date">Feb 2014 - Nov 2018</span></p></div><p class="cv-location"><span data-i18n="cv.moscow">Moscow, Russia</span></p><ul>
+          <li><span data-i18n="cv.yandex.monitoring">Built Python backend services and CLI tools for monitoring, plus AngularJS interfaces for notifications and network operations.</span></li>
+          <li><span data-i18n="cv.yandex.network">Developed highly available network management systems and a Go-based firewall rule management service.</span></li>
+          <li><span data-i18n="cv.yandex.grafana">Extended Grafana with an authentication proxy, bug fixes and features, including upstream contributions.</span></li>
+          <li><span data-i18n="cv.yandex.racktables">Contributed to RackTables, a data center asset management system.</span></li>
+          <li><a href="https://youtu.be/EM2HwYBcNzk"><span data-i18n="cv.yandex.talk">Presented Yandex’s internal network security system at a Yandex conference on networking and data center operations.</span></a></li>
+        </ul><p class="tech-stack"><span><span data-i18n="cv.stack">Tech stack:</span></span> <code>Python</code> <code>Go</code> <code>JavaScript</code> <code>AngularJS</code> <code>PHP</code></p></article>
+        <article class="cv-role"><div class="cv-role-heading"><h3><span data-i18n="cv.moex.role">Python Trainer &amp; Technical Consultant @ Moscow Exchange</span></h3><p class="cv-date"><span data-i18n="cv.moex.date">Apr 2015 - Oct 2015</span></p></div><p class="cv-location"><span data-i18n="cv.moscow">Moscow, Russia</span></p><ul>
+          <li><span data-i18n="cv.moex.training">Designed and delivered a Python course for QA specialists.</span></li>
+          <li><span data-i18n="cv.moex.audit">Audited the codebase and advised on code quality and engineering practices.</span></li>
         </ul></article>
-        <article class="cv-role"><div class="cv-role-heading"><h3>Software Development Engineer in Test @ Kaspersky Lab</h3><p class="cv-date">Apr 2013 - Feb 2014</p></div><p class="cv-location">Moscow, Russia</p><p class="cv-team">Infrastructure team</p><ul>
-          <li>Built a distributed performance testing framework for notification services serving all Kaspersky Security Network clients, collecting test results and system metrics.</li>
-          <li>Developed Ruby-based functional tests and designed and delivered internal Python training.</li>
-        </ul><p class="tech-stack"><span>Tech stack:</span> <code>Python</code> <code>Twisted</code> <code>Ruby</code> <code>Ubuntu</code> <code>Jenkins</code></p></article>
-        <article class="cv-role"><div class="cv-role-heading"><h3>Test Engineer @ Kaspersky Lab</h3><p class="cv-date">Apr 2012 - Apr 2013</p></div><p class="cv-team">Infrastructure team</p></article>
-        <article class="cv-role"><div class="cv-role-heading"><h3>Software Developer @ ASD Technologies Company</h3><p class="cv-date">Feb 2012 - Apr 2012</p></div><p class="cv-location">Nizhniy Novgorod, Russia</p><ul>
-          <li>Developed the Python backend for a file storage platform.</li>
-        </ul><p class="tech-stack"><span>Tech stack:</span> <code>Python</code> <code>Django</code> <code>PostgreSQL</code></p></article>
-        <article class="cv-role"><div class="cv-role-heading"><h3>Test Engineer @ MERA</h3><p class="cv-date">Feb 2010 - Jan 2012</p></div><p class="cv-location">Nizhniy Novgorod, Russia</p><ul>
-          <li>Developed automated backend tests and a distributed test framework.</li>
-        </ul><p class="tech-stack"><span>Tech stack:</span> <code>Python</code> <code>unittest</code> <code>Paramiko</code> <code>RHEL</code> <code>Perforce</code></p></article></section>
-      <section class="cv-section" id="education" aria-labelledby="education-title"><h2 id="education-title"><span class="syntax" aria-hidden="true">## </span>Education</h2><div class="cv-role-heading"><h3>BA, Compute systems and networks @ NNGTU</h3><p class="cv-date">2004 - 2011</p></div></section>
+        <article class="cv-role"><div class="cv-role-heading"><h3><span data-i18n="cv.kaspersky.sdet">Software Development Engineer in Test @ Kaspersky Lab</span></h3><p class="cv-date"><span data-i18n="cv.kaspersky.sdetDate">Apr 2013 - Feb 2014</span></p></div><p class="cv-location"><span data-i18n="cv.moscow">Moscow, Russia</span></p><p class="cv-team"><span data-i18n="cv.kaspersky.team">Infrastructure team</span></p><ul>
+          <li><span data-i18n="cv.kaspersky.perf">Built a distributed performance testing framework for notification services serving all Kaspersky Security Network clients, collecting test results and system metrics.</span></li>
+          <li><span data-i18n="cv.kaspersky.tests">Developed Ruby-based functional tests and designed and delivered internal Python training.</span></li>
+        </ul><p class="tech-stack"><span><span data-i18n="cv.stack">Tech stack:</span></span> <code>Python</code> <code>Twisted</code> <code>Ruby</code> <code>Ubuntu</code> <code>Jenkins</code></p></article>
+        <article class="cv-role"><div class="cv-role-heading"><h3><span data-i18n="cv.kaspersky.test">Test Engineer @ Kaspersky Lab</span></h3><p class="cv-date"><span data-i18n="cv.kaspersky.testDate">Apr 2012 - Apr 2013</span></p></div><p class="cv-team"><span data-i18n="cv.kaspersky.team">Infrastructure team</span></p></article>
+        <article class="cv-role"><div class="cv-role-heading"><h3><span data-i18n="cv.asd.role">Software Developer @ ASD Technologies Company</span></h3><p class="cv-date"><span data-i18n="cv.asd.date">Feb 2012 - Apr 2012</span></p></div><p class="cv-location"><span data-i18n="cv.nizhny">Nizhniy Novgorod, Russia</span></p><ul>
+          <li><span data-i18n="cv.asd.backend">Developed the Python backend for a file storage platform.</span></li>
+        </ul><p class="tech-stack"><span><span data-i18n="cv.stack">Tech stack:</span></span> <code>Python</code> <code>Django</code> <code>PostgreSQL</code></p></article>
+        <article class="cv-role"><div class="cv-role-heading"><h3><span data-i18n="cv.mera.role">Test Engineer @ MERA</span></h3><p class="cv-date"><span data-i18n="cv.mera.date">Feb 2010 - Jan 2012</span></p></div><p class="cv-location"><span data-i18n="cv.nizhny">Nizhniy Novgorod, Russia</span></p><ul>
+          <li><span data-i18n="cv.mera.tests">Developed automated backend tests and a distributed test framework.</span></li>
+        </ul><p class="tech-stack"><span><span data-i18n="cv.stack">Tech stack:</span></span> <code>Python</code> <code>unittest</code> <code>Paramiko</code> <code>RHEL</code> <code>Perforce</code></p></article></section>
+      <section class="cv-section" id="education" aria-labelledby="education-title"><h2 id="education-title"><span class="syntax" aria-hidden="true">## </span><span data-i18n="nav.education">Education</span></h2><div class="cv-role-heading"><h3><span data-i18n="cv.education">BA, Compute systems and networks @ NNGTU</span></h3><p class="cv-date">2004 - 2011</p></div></section>
     </main>
   </div>
-  <footer class="footer shell"><span>Alexandr Kushnarev</span><a href="/">Homepage</a></footer>
+  <footer class="footer shell"><span>Aleksandr Kushnarev</span><a href="/"><span data-i18n="nav.home">Homepage</span></a></footer>
+  <dialog class="language-notice" id="language-notice" aria-labelledby="language-notice-title" aria-describedby="language-notice-body"><h2 id="language-notice-title"></h2><p id="language-notice-body"></p><div class="notice-actions"><button type="button" class="notice-continue" id="language-notice-continue"></button><button type="button" class="notice-english" id="language-notice-english"></button></div></dialog>
 </body>
 </html>
