@@ -13,7 +13,15 @@ export const translations = {
     "ui.identity": "Name and pronouns",
     "identity.pronounsValue": "he/his",
     "themeSystem": "System theme",
-    "ui.theme": "Color theme"
+    "ui.theme": "Color theme",
+    "copy.label": "Copy for LLM",
+    "copy.aria": "Copy for LLM — English Markdown",
+    "copy.success": "English Markdown copied.",
+    "copy.title": "Copy Markdown (English)",
+    "copy.manual": "Automatic copying is unavailable here. Copy the selected Markdown below.",
+    "copy.content": "English Markdown content",
+    "copy.select": "Select Markdown",
+    "copy.close": "Close"
   },
   "fr": {
     "skip": "Aller au contenu",
@@ -170,7 +178,15 @@ export const translations = {
     "identity.pronounsValue": "il/lui",
     "themeSystem": "Thème système",
     "ui.theme": "Thème de couleur",
-    "talk.speaker": "Intervenant à la conférence Yandex Next Hop 2018."
+    "talk.speaker": "Intervenant à la conférence Yandex Next Hop 2018.",
+    "copy.label": "Copier pour LLM",
+    "copy.aria": "Copier pour LLM — Markdown en anglais",
+    "copy.success": "Markdown en anglais copié.",
+    "copy.title": "Copier le Markdown (anglais)",
+    "copy.manual": "La copie automatique est indisponible ici. Copiez le Markdown sélectionné ci-dessous.",
+    "copy.content": "Contenu Markdown en anglais",
+    "copy.select": "Sélectionner le Markdown",
+    "copy.close": "Fermer"
   },
   "ru": {
     "skip": "Перейти к содержимому",
@@ -327,6 +343,14 @@ export const translations = {
     "identity.pronounsValue": "он/его",
     "themeSystem": "Системная тема",
     "ui.theme": "Цветовая тема",
-    "talk.speaker": "Докладчик на конференции Yandex Next Hop 2018."
+    "talk.speaker": "Докладчик на конференции Yandex Next Hop 2018.",
+    "copy.label": "Копировать для LLM",
+    "copy.aria": "Копировать для LLM — Markdown на английском",
+    "copy.success": "Markdown на английском скопирован.",
+    "copy.title": "Копировать Markdown (на английском)",
+    "copy.manual": "Автоматическое копирование здесь недоступно. Скопируйте выделенный Markdown ниже.",
+    "copy.content": "Содержимое Markdown на английском",
+    "copy.select": "Выделить Markdown",
+    "copy.close": "Закрыть"
   }
 };
