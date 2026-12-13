@@ -46,15 +46,15 @@ Wargaming · 2020–2022
 
 ### [ADVNTR](https://advntr.space)
 
-Turn cycling and hiking GPS tracks into designed trip posters, privately in your browser.
+Turn cycling and hiking GPS tracks into designed trip posters, privately in your browser. Best on desktop. Some features may be limited on phones.
 
 Live
 
-### Poster editor
+### [Poster Studio](https://advntr.space/poster_editor)
 
-A poster editor built around a depth model.
+Place poster text between layers of a photo using a depth model that runs in your browser. Best on desktop. Some features may be limited on phones.
 
-Not yet public
+Live
 
 ### KitchenOS
 
