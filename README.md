@@ -24,7 +24,7 @@ The new pages support English, French and Russian, including localized pronouns.
 
 The name is plain black in the light theme, or light text in the dark theme, while idle. After a 10-second initial pause, a narrow monochrome highlight sweeps left to right over 6 seconds, returns over 6 seconds, then rests for 10 seconds. The highlight appears only during movement; link hovers retain their chrome colors. Link chrome runs on interaction. Both honor reduced-motion preferences. Asset query versions are content hashes to prevent stale cached styling or scripts after publication.
 
-The color theme follows the operating system by default, including changes while the page is open. The theme selector offers System, Light and Dark; an explicit choice is saved, and selecting System removes the override. Without JavaScript, the CSS also follows the system.
+The color theme follows the operating system by default, including changes while the page is open. The theme icon toggles between light and dark and saves the chosen theme. Without JavaScript, the CSS also follows the system.
 
 ## AI-readable static content
 
@@ -32,4 +32,4 @@ GitHub Pages serves `/llms.txt`, `/index.md`, and `/cv/index.md` directly. Both 
 
 English HTML is the source. After editing it, run `python3 scripts/export-profile.py`; use `python3 scripts/export-profile.py --check` to verify the generated Markdown, guide and structured data stay in sync. Translations are in `assets/home/translations.mjs`.
 
-The top-right **Copy for LLM** button copies the English source Markdown for the current page (profile on the homepage, full CV on the CV page). Generated JSON embeds the same Markdown for an immediate clipboard write; no network request or LLM call is needed. A manual selection dialog is available if clipboard access is blocked.
+The top-right copy button labeled **for LLM** copies the English source Markdown for the current page (profile on the homepage, full CV on the CV page). Generated JSON embeds the same Markdown for an immediate clipboard write; no network request or LLM call is needed. A manual selection dialog is available if clipboard access is blocked.
