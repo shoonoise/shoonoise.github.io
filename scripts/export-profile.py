@@ -131,10 +131,14 @@ Public professional profile, projects, work preferences and CV. The Markdown pag
     outputs = {'index.md': '\n'.join(profile), 'cv/index.md': '\n'.join(resume), 'llms.txt': guide}
     for path, source in sources.items():
         source = re.sub(r'\s*<script type="application/ld\+json" id="person-data">.*?</script>', '', source, flags=re.S)
+        source = re.sub(r'\s*<script type="application/json" id="llm-copy-data">.*?</script>', '', source, flags=re.S)
         source = re.sub(r'\s*<link rel="(?:alternate|describedby)" type="(?:text/markdown|text/plain)"[^>]+>', '', source)
         markdown = '/index.md' if path == 'index.html' else '/cv/index.md'
         additions = f'  <link rel="alternate" type="text/markdown" href="{markdown}">\n  <link rel="describedby" type="text/plain" href="/llms.txt">\n'
         additions += '  <script type="application/ld+json" id="person-data">\n' + json.dumps(person, ensure_ascii=False, indent=2) + '\n  </script>\n'
+        copy_source = 'index.md' if path == 'index.html' else 'cv/index.md'
+        payload = json.dumps(outputs[copy_source], ensure_ascii=False).replace('<', '\\u003c')
+        additions += '  <script type="application/json" id="llm-copy-data">' + payload + '</script>\n'
         outputs[path] = source.replace('</head>', additions + '</head>')
     return outputs
 
