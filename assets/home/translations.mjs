@@ -10,7 +10,10 @@ export const translations = {
     "nav.cvLinks": "CV links",
     "identity.preferred": "Preferred name",
     "identity.pronouns": "Pronouns",
-    "ui.identity": "Name and pronouns"
+    "ui.identity": "Name and pronouns",
+    "identity.pronounsValue": "he/his",
+    "themeSystem": "System theme",
+    "ui.theme": "Color theme"
   },
   "fr": {
     "skip": "Aller au contenu",
@@ -18,7 +21,7 @@ export const translations = {
     "paris": "Paris, France",
     "callMe": "Appelez-moi",
     "sasha": "Sasha",
-    "sashaTip": "Sasha se prononce approximativement « SA-cha », et Aleksandr « a-liék-SAN-dr ». Sasha est un diminutif russe courant d’Aleksandr ; c’est le prénom que je préfère.",
+    "sashaTip": "Sasha se prononce approximativement « SA-cha », et Aleksandr « a-liék-SAN-dr ». Sasha est un diminutif russe courant d’Aleksandr ; c’est le prénom que je préfère. Alex me convient aussi.",
     "nav.about": "À propos",
     "nav.projects": "Projets",
     "nav.highlights": "Parcours en bref",
@@ -163,7 +166,10 @@ export const translations = {
     "page.cv.description": "CV d’Aleksandr Kushnarev : ingénieur logiciel Staff, Python et ingénierie IA. Expérience, compétences et formation.",
     "identity.preferred": "Prénom préféré",
     "identity.pronouns": "Pronoms",
-    "ui.identity": "Prénom et pronoms"
+    "ui.identity": "Prénom et pronoms",
+    "identity.pronounsValue": "il/lui",
+    "themeSystem": "Thème système",
+    "ui.theme": "Thème de couleur"
   },
   "ru": {
     "skip": "Перейти к содержимому",
@@ -316,6 +322,9 @@ export const translations = {
     "page.cv.description": "Резюме Aleksandr Kushnarev: Staff-инженер, Python и AI. Опыт работы, навыки и образование.",
     "identity.preferred": "Предпочитаемое имя",
     "identity.pronouns": "Местоимения",
-    "ui.identity": "Имя и местоимения"
+    "ui.identity": "Имя и местоимения",
+    "identity.pronounsValue": "он/его",
+    "themeSystem": "Системная тема",
+    "ui.theme": "Цветовая тема"
   }
 };

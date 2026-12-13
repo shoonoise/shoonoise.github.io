@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -15,10 +15,10 @@
   <link rel="alternate" type="application/atom+xml" title="Blog archive feed" href="/atom.xml">
   <link rel="preload" href="/assets/home/fonts/IBMPlexMono-Regular.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="/assets/home/fonts/IBMPlexMono-SemiBold.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="/assets/home/style.css?v=61f3f73a74">
-  <script src="/assets/home/theme.js"></script>
-  <script type="module" src="/assets/home/language.mjs?v=58382326ea"></script>
-  <script src="/assets/home/navigation.js?v=37b4e9f031" defer></script>
+  <link rel="stylesheet" href="/assets/home/style.css?v=d435f64d63">
+  <script src="/assets/home/theme.js?v=e60ee832f9"></script>
+  <script type="module" src="/assets/home/language.mjs?v=8928c8de34"></script>
+  <script src="/assets/home/navigation.js?v=119414c54a" defer></script>
   <link rel="alternate" type="text/markdown" href="/index.md">
   <link rel="describedby" type="text/plain" href="/llms.txt">
   <script type="application/ld+json" id="person-data">
@@ -29,7 +29,10 @@
   "name": "Aleksandr Kushnarev",
   "givenName": "Aleksandr",
   "familyName": "Kushnarev",
-  "alternateName": "Sasha Kushnarev",
+  "alternateName": [
+    "Sasha Kushnarev",
+    "Alex Kushnarev"
+  ],
   "pronouns": "he/his",
   "url": "https://shoonoise.github.io/",
   "jobTitle": "Staff Software Engineer",
@@ -79,7 +82,7 @@
   <a class="skip-link" href="#about"><span data-i18n="skip">Skip to content</span></a>
   <header class="topbar shell">
     <a class="document-path" href="#about"><span>shoonoise</span> / index.md</a>
-    <div class="header-controls"><div class="language-switcher" role="group" aria-label="Website language" data-i18n-aria-label="ui.language" hidden><button type="button" class="language-button" data-language="en" lang="en" aria-label="English" aria-pressed="true">EN</button><button type="button" class="language-button" data-language="fr" lang="fr" aria-label="Français" aria-pressed="false">FR</button><button type="button" class="language-button" data-language="ru" lang="ru" aria-label="Русский" aria-pressed="false">RU</button></div><button class="theme-toggle" type="button" hidden>Light theme</button></div>
+    <div class="header-controls"><div class="language-switcher" role="group" aria-label="Website language" data-i18n-aria-label="ui.language" hidden><button type="button" class="language-button" data-language="en" lang="en" aria-label="English" aria-pressed="true">EN</button><button type="button" class="language-button" data-language="fr" lang="fr" aria-label="Français" aria-pressed="false">FR</button><button type="button" class="language-button" data-language="ru" lang="ru" aria-label="Русский" aria-pressed="false">RU</button></div><select class="theme-toggle" aria-label="Color theme" data-i18n-aria-label="ui.theme" hidden><option value="system" data-i18n="themeSystem">System theme</option><option value="light" data-i18n="themeLight">Light theme</option><option value="dark" data-i18n="themeDark">Dark theme</option></select></div>
   </header>
   <div class="layout shell">
     <aside class="rail" aria-label="Profile and navigation" data-i18n-aria-label="nav.profile">
@@ -99,7 +102,7 @@
     <main id="content">
       <section id="about" class="intro" aria-labelledby="page-title">
         <h1 id="page-title"><span class="chrome-name">Aleksandr</span><br> <span class="chrome-name">Kushnarev.</span></h1>
-        <dl class="identity-details" aria-label="Name and pronouns" data-i18n-aria-label="ui.identity"><div><dt><span data-i18n="identity.preferred">Preferred name</span></dt><dd><span class="with-tip" data-tooltip-languages="en fr"><span class="tip-trigger" tabindex="0" aria-describedby="preferred-name-note"><span data-i18n="sasha">Sasha</span></span><span id="preferred-name-note" class="tip-content" role="tooltip"><span data-i18n="sashaTip">Sasha is pronounced roughly SAH-shuh, and Aleksandr ah-lyek-SAHN-dr. Sasha is a common Russian short form of Aleksandr, and the name I prefer to go by.</span></span></span></dd></div><div data-profile-field="pronouns"><dt><span data-i18n="identity.pronouns">Pronouns</span></dt><dd>he/his</dd></div></dl>
+        <dl class="identity-details" aria-label="Name and pronouns" data-i18n-aria-label="ui.identity"><div><dt><span data-i18n="identity.preferred">Preferred name</span></dt><dd><span class="with-tip" data-tooltip-languages="en fr"><span class="tip-trigger" tabindex="0" aria-describedby="preferred-name-note"><span data-i18n="sasha">Sasha</span></span><span id="preferred-name-note" class="tip-content" role="tooltip"><span data-i18n="sashaTip">Sasha is pronounced roughly SAH-shuh, and Aleksandr ah-lyek-SAHN-dr. Sasha is a common Russian short form of Aleksandr, and the name I prefer to go by. Alex is also fine.</span></span></span></dd></div><div data-profile-field="pronouns"><dt><span data-i18n="identity.pronouns">Pronouns</span></dt><dd><span data-i18n="identity.pronounsValue">he/his</span></dd></div></dl>
         <p class="lead"><span data-i18n="intro.lead">Staff software engineer. Python, systems, and practical AI.</span></p>
         <p class="summary"><span data-i18n="intro.summary">15+ years across software engineering, from system design to production operations. Python specialist, focused on autonomous agents, LLM-enabled automations, and better tools for engineers. I mentor engineers at work and outside it.</span></p>
         <dl class="work-preferences">

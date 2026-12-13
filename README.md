@@ -16,13 +16,15 @@ GitHub Pages serves the root of `master`. Existing blog posts, archives, assets,
 
 ## Languages and profile
 
-The new pages support English, French and Russian. Language selection uses the URL (`?lang=fr`), an explicit saved choice, then browser preferences. French and Russian show the requested work-language notices; automatic notices are remembered for the current tab session. The original downloadable PDF remains English.
+The new pages support English, French and Russian, including localized pronouns. Language selection uses the URL (`?lang=fr`), an explicit saved choice, then browser preferences. French and Russian show the requested work-language notices; automatic notices are remembered for the current tab session. The original downloadable PDF remains English.
 
 - `assets/home/language.mjs`: detection, switching, notices, and tooltips.
 - `assets/home/translations.mjs`: French/Russian copy and shared control labels. English page text is the fallback.
 - `index.html`: work preferences, employer projects, personal projects, mentoring and the Next Hop recording.
 
 The name always has a chrome finish. After a 10-second initial pause it sweeps left to right over 6 seconds, returns over 6 seconds, then rests for 10 seconds. Link chrome runs on interaction. Both honor reduced-motion preferences. Asset query versions are content hashes to prevent stale cached styling or scripts after publication.
+
+The color theme follows the operating system by default, including changes while the page is open. The theme selector offers System, Light and Dark; an explicit choice is saved, and selecting System removes the override. Without JavaScript, the CSS also follows the system.
 
 ## AI-readable static content
 

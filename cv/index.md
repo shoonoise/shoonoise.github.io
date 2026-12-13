@@ -1,6 +1,6 @@
 # Aleksandr Kushnarev
 
-Preferred name: Sasha. Pronouns: he/his.
+Preferred name: Sasha. Alex is also acceptable in English and French. Pronouns: he/his.
 
 Staff Software Engineer | Python & AI Engineering
 

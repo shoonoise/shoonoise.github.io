@@ -1,19 +1,12 @@
 (() => {
-  const toggle = document.querySelector('.theme-toggle');
-  const updateLabel = () => {
-    const key = document.documentElement.dataset.theme === 'light' ? 'themeDark' : 'themeLight';
-    const fallback = key === 'themeDark' ? 'Dark theme' : 'Light theme';
-    toggle.textContent = window.siteLanguage?.translate(key, fallback) || fallback;
-  };
-  addEventListener('site:languagechange', updateLabel);
-  updateLabel();
-  toggle.hidden = false;
-  toggle.addEventListener('click', () => {
-    const theme = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
-    document.documentElement.dataset.theme = theme;
-    try { localStorage.setItem('homepage-theme', theme); } catch { /* Optional preference persistence. */ }
-    updateLabel();
-  });
+  const themeControl = document.querySelector('.theme-toggle');
+  if (window.siteTheme) {
+    const syncThemeControl = () => { themeControl.value = window.siteTheme.preference; };
+    syncThemeControl();
+    themeControl.hidden = false;
+    addEventListener('site:themechange', syncThemeControl);
+    themeControl.addEventListener('change', () => window.siteTheme.setPreference(themeControl.value));
+  }
 
   const links = [...document.querySelectorAll('.sections a')];
   const sections = links.map(link => document.querySelector(link.hash));
