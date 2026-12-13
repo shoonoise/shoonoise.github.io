@@ -571,3 +571,45 @@ h3 {
   .cv-page .cv-role-heading { flex-direction: row; }
   .cv-section { margin: 24px 0; }
 }
+
+/* Foil-like reflections stay inside the glyphs; the page stays quiet at rest. */
+:root {
+  --chrome-ink: linear-gradient(110deg,
+    #879c92 0%, #dce8e2 9%, #ffffff 17%,
+    #d8b8ec 27%, #a9cbef 36%, #f8efc7 44%,
+    #ffffff 49%, #7e9690 52%, #d9e8ff 57%,
+    #f2bedc 67%, #e0f6ca 77%, #93aaa4 88%, #edf2f0 100%);
+}
+:root[data-theme="light"] {
+  --chrome-ink: linear-gradient(110deg,
+    #28433b 0%, #53606a 9%, #293846 17%,
+    #6b437d 27%, #31566d 36%, #74603b 44%,
+    #273a40 49%, #69576d 52%, #354e77 57%,
+    #7c4665 67%, #3c634b 77%, #344b4d 88%, #28433b 100%);
+}
+@keyframes chrome-sheen {
+  from { background-position: 0% 50%; }
+  to { background-position: 100% 50%; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+  @supports ((background-clip: text) or (-webkit-background-clip: text)) {
+    a[href]:is(:hover, :focus-visible) {
+      background-image: var(--chrome-ink);
+      background-size: 280% 100%;
+      background-repeat: no-repeat;
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: chrome-sheen 2.2s ease-in-out infinite alternate;
+    }
+  }
+}
+@media print {
+  a[href] {
+    animation: none !important;
+    background-image: none !important;
+    -webkit-text-fill-color: currentColor !important;
+  }
+}
+
+.project-year { display: block; margin-top: 6px; white-space: nowrap; }
