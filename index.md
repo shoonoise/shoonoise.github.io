@@ -14,7 +14,7 @@ Staff software engineer. Python, systems, and practical AI.
 - **Contract:** CDI only. EOR employment is welcome.
 - **Domains:** AI · DevEx · ML · Infrastructure
 
-French proficiency: A2, learning; not yet ready for a French-only work environment. The Russian-language notice says that the current remote-work search focuses on companies based outside Russia.
+French proficiency: A2, learning; not yet ready for a French-only work environment. The current job search considers only companies based outside Russia.
 
 ## Selected and personal projects
 

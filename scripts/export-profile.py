@@ -58,7 +58,7 @@ def export():
     preferences = [(text(row.one(tag('dt'))), text(row.one(tag('dd')))) for row in home.one(cls('work-preferences')).all(tag('div'))]
     profile = [f'# {name}', '', 'Preferred name: Sasha. Pronouns: he/his.', '', text(home.one(cls('lead'))), '', summary, '', '## Work preferences', '']
     profile += [f'- **{label}:** {value}' for label, value in preferences]
-    profile += ['', 'French proficiency: A2, learning; not yet ready for a French-only work environment. The Russian-language notice says that the current remote-work search focuses on companies based outside Russia.', '', '## Selected and personal projects', '', 'Employer-project years reflect the CV role periods, rather than verified project-specific start and end dates.', '']
+    profile += ['', 'French proficiency: A2, learning; not yet ready for a French-only work environment. The current job search considers only companies based outside Russia.', '', '## Selected and personal projects', '', 'Employer-project years reflect the CV role periods, rather than verified project-specific start and end dates.', '']
     for project in home.all(cls('project')):
         heading = project.one(tag('h3'))
         links = heading.all(tag('a'))

@@ -1,4 +1,4 @@
-import { translations } from './translations.mjs?v=23496875da';
+import { translations } from './translations.mjs?v=ab970887bd';
 
 const supported = ['en', 'fr', 'ru'];
 const baseLanguage = value => String(value || '').trim().toLowerCase().split('-')[0];
