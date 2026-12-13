@@ -1,0 +1,77 @@
+# Aleksandr Kushnarev
+
+Preferred name: Sasha. Pronouns: he/his.
+
+Staff software engineer. Python, systems, and practical AI.
+
+15+ years across software engineering, from system design to production operations. Python specialist, focused on autonomous agents, LLM-enabled automations, and better tools for engineers. I mentor engineers at work and outside it.
+
+## Work preferences
+
+- **Location:** Paris, France. Authorized to work in France.
+- **Work setup:** Hybrid, or remote with an established remote culture. Fully on-site is possible, but less preferred.
+- **Working language:** English. French (A2, learning)
+- **Contract:** CDI only. EOR employment is welcome.
+- **Domains:** AI · DevEx · ML · Infrastructure
+
+French proficiency: A2, learning; not yet ready for a French-only work environment. The Russian-language notice says that the current remote-work search focuses on companies based outside Russia.
+
+## Selected and personal projects
+
+Employer-project years reflect the CV role periods, rather than verified project-specific start and end dates.
+
+### Autonomous engineering agent
+
+Cloud-based agent for engineering tasks and LLM-enabled automations, integrated with internal and external systems.
+
+Hivebrite · 2025–present
+
+### Workflow automation
+
+Execution agent and backend for complex, multi-step workflows that automate community back-office tasks.
+
+Hivebrite · 2025–present
+
+### [Data clean room](https://knowledgebase.zetaglobal.com/kb/clean-room)
+
+Built and owned the clean room feature for a data marketing platform, from development through market launch.
+
+Zeta Global · 2022–2025
+
+### ML platform system design
+
+Led the design and implementation of ML infrastructure: pipelines, frameworks, visualization tools, and data mining systems.
+
+Wargaming · 2020–2022
+
+### [ADVNTR](https://advntr.space)
+
+Turn cycling and hiking GPS tracks into designed trip posters, privately in your browser.
+
+Live
+
+### Poster editor
+
+A poster editor built around a depth model.
+
+Not yet public
+
+### KitchenOS
+
+An AI-assisted household food workspace for pantry, recipes, meals, and shopping.
+
+In progress
+
+## Highlights and speaking
+
+- Lead Temporal adoption across teams through technical support, best practices, and tech talks.
+- Led ML infrastructure design and implementation in Wargaming’s AI Research & Development team.
+- [Firewall at Yandex — Next Hop 2018](https://youtu.be/EM2HwYBcNzk). Recording in Russian. How Yandex evolved employee access control and data-centre isolation, moving to host-based filtering and automated firewall-rule management.
+- Designed and delivered Python training for QA specialists at Moscow Exchange.
+
+## Links
+
+- [Full CV](https://shoonoise.github.io/cv/index.md)
+- [GitHub](https://github.com/shoonoise)
+- [LinkedIn](https://www.linkedin.com/in/alexander-kushnarev)
+- [Email: avkushnarev+job@gmail.com](mailto:avkushnarev+job@gmail.com)

@@ -1,0 +1,17 @@
+# Aleksandr Kushnarev
+
+> Staff Software Engineer and mentor based in Paris, France. Preferred name: Sasha. Python, AI, developer experience, machine learning and infrastructure.
+
+Base URL: https://shoonoise.github.io/
+
+Public professional profile, projects, work preferences and CV. The Markdown pages below are the English source versions and require no JavaScript. The website also offers French and Russian translations. English is the working language; French is A2 and still being learned.
+
+## Profile
+
+- [Profile, work preferences and projects](index.md): Work authorization in France, CDI/EOR preferences, work setup, languages, mentoring, employer and personal projects, and the Next Hop recording.
+- [Complete CV](cv/index.md): Experience, role dates, skills, languages and education.
+
+## Human-readable pages
+
+- [Homepage](https://shoonoise.github.io/): EN/FR/RU profile and projects.
+- [CV](https://shoonoise.github.io/cv/): Separate CV page with the original English PDF download.
