@@ -22,7 +22,7 @@ The new pages support English, French and Russian, including localized pronouns.
 - `assets/home/translations.mjs`: French/Russian copy and shared control labels. English page text is the fallback.
 - `index.html`: work preferences, employer projects, personal projects, mentoring and the Next Hop recording.
 
-The name is plain black in the light theme, or light text in the dark theme, while idle. After a 10-second initial pause, a narrow monochrome highlight sweeps left to right over 6 seconds, returns over 6 seconds, then rests for 10 seconds. The highlight appears only during movement; link hovers retain their chrome colors. Link chrome runs on interaction. Both honor reduced-motion preferences. Asset query versions are content hashes to prevent stale cached styling or scripts after publication.
+The name is plain black in the light theme, or light text in the dark theme, while idle. After a 10-second initial pause, a neon chrome highlight sweeps left to right over 6 seconds, returns over 6 seconds, then rests for 10 seconds. The highlight blends into the idle text color at both ends of the sweep. Link chrome runs on interaction. Both honor reduced-motion preferences. Asset query versions are content hashes to prevent stale cached styling or scripts after publication.
 
 The color theme follows the operating system by default, including changes while the page is open. The theme icon toggles between light and dark and saves the chosen theme. Without JavaScript, the CSS also follows the system.
 
