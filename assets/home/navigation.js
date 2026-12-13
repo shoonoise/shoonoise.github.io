@@ -1,5 +1,5 @@
 (() => {
-  const links = [...document.querySelectorAll('.sections a')];
+  const links = [...document.querySelectorAll('.sections a[href^="#"]')];
   const sections = links.map(link => document.querySelector(link.hash));
   let scheduled = false;
   const updateCurrent = () => {
