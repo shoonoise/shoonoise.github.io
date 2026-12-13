@@ -22,7 +22,7 @@ export const translations = {
   },
   "fr": {
     "skip": "Aller au contenu",
-    "role": "Ingénieur logiciel Staff",
+    "role": "Ingénieur logiciel",
     "paris": "Paris, France",
     "callMe": "Appelez-moi",
     "sasha": "Sasha",
@@ -184,7 +184,7 @@ export const translations = {
   },
   "ru": {
     "skip": "Перейти к содержимому",
-    "role": "Staff-инженер",
+    "role": "Инженер-программист",
     "paris": "Париж, Франция",
     "callMe": "Можно просто",
     "sasha": "Саша",
