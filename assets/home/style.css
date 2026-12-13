@@ -12,6 +12,13 @@
   font-display:swap;
 }
 
+@font-face {
+  font-family:Plex Action;
+  src:url("./fonts/IBMPlexMono-Bold.woff2") format("woff2");
+  font-weight:700;
+  font-display:swap;
+}
+
 :root {
   color-scheme:dark;
   --bg:#101512;
@@ -265,9 +272,49 @@ h3 {
 }
 
 .cv-link {
-  display:inline-block;
   margin-top:24px;
-  font-size:18px;
+}
+
+.cv-action {
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  max-width:100%;
+  min-height:44px;
+  padding:10px 12px;
+  border-inline-start:2px solid var(--accent);
+  background:color-mix(in srgb, var(--accent) 8%, var(--bg));
+  color:var(--text);
+  font:700 15px/1.4 "Plex Action", Plex, monospace;
+}
+
+.cv-action:is(:hover, :focus-visible) {
+  background:color-mix(in srgb, var(--accent) 16%, var(--bg));
+  text-decoration:none;
+}
+
+.cv-action-icon {
+  flex:none;
+  inline-size:1.15em;
+  block-size:1em;
+  overflow:hidden;
+  color:var(--accent);
+  font:400 18px/1 Plex, monospace;
+  text-align:center;
+}
+
+.cv-action-icon span {
+  display:block;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .cv-action:is(:hover, :focus-visible) .cv-action-frames {
+    animation:cv-action-glyphs 1.5s steps(5, end) infinite;
+  }
+
+  @keyframes cv-action-glyphs {
+    to { transform:translateY(-100%); }
+  }
 }
 
 .section {
@@ -476,7 +523,6 @@ h3 {
     margin-top:18px;
   }
   .cv-link {
-    font-size:16px;
     margin-top:22px;
   }
   h2 {
@@ -572,7 +618,7 @@ h3 {
 .syntax { color: var(--muted); }
 .cv-title { margin-top: 20px; font-size: 18px; color: var(--muted); }
 .cv-contact { list-style: none; padding: 0; margin: 12px 0 0; font-size: 14px; overflow-wrap: anywhere; }
-.cv-actions { display: flex; flex-wrap: wrap; gap: 16px 28px; margin-top: 24px; }
+.cv-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; margin-top: 24px; }
 .cv-section { margin: 44px 0 48px; scroll-margin-top: 32px; }
 .cv-section h2 { font-size: 26px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; }
 .cv-summary { border-left: 3px solid var(--line); padding-left: 20px; }
@@ -646,7 +692,7 @@ h3 {
 }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) and (forced-colors: none) {
   @supports ((background-clip: text) or (-webkit-background-clip: text)) {
-    a[href]:is(:hover, :focus-visible) {
+    a[href]:not(.cv-action):is(:hover, :focus-visible) {
       background-image: var(--chrome-ink);
       background-size: 280% 100%;
       background-repeat: no-repeat;
