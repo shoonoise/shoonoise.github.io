@@ -56,7 +56,7 @@ def export():
     summary = text(home.one(cls('summary')))
     email = home.one(lambda node: node.attrs.get('href', '').startswith('mailto:')).attrs['href'].removeprefix('mailto:')
     preferences = [(text(row.one(tag('dt'))), text(row.one(tag('dd')))) for row in home.one(cls('work-preferences')).all(tag('div'))]
-    profile = [f'# {name}', '', 'Preferred name: Sasha. Pronouns: he/his.', '', text(home.one(cls('lead'))), '', summary, '', '## Work preferences', '']
+    profile = [f'# {name}', '', 'Preferred name: Sasha. Alex is also acceptable in English and French. Pronouns: he/his.', '', text(home.one(cls('lead'))), '', summary, '', '## Work preferences', '']
     profile += [f'- **{label}:** {value}' for label, value in preferences]
     profile += ['', 'French proficiency: A2, learning; not yet ready for a French-only work environment. The current job search considers only companies based outside Russia.', '', '## Selected and personal projects', '', 'Employer-project years reflect the CV role periods, rather than verified project-specific start and end dates.', '']
     for project in home.all(cls('project')):
@@ -78,7 +78,7 @@ def export():
         else: profile += ['- ' + text(item)]
     profile += ['', '## Links', '', f'- [Full CV]({BASE}cv/index.md)', '- [GitHub](https://github.com/shoonoise)', '- [LinkedIn](https://www.linkedin.com/in/alexander-kushnarev)', f'- [Email: {email}](mailto:{email})', '']
 
-    resume = [f'# {name}', '', 'Preferred name: Sasha. Pronouns: he/his.', '', text(cv.one(cls('cv-title'))), '', f'Paris, France · [{email}](mailto:{email})', '', '## Summary', '']
+    resume = [f'# {name}', '', 'Preferred name: Sasha. Alex is also acceptable in English and French. Pronouns: he/his.', '', text(cv.one(cls('cv-title'))), '', f'Paris, France · [{email}](mailto:{email})', '', '## Summary', '']
     resume += [text(p) for p in cv.one(cls('cv-summary')).all(tag('p'))]
     resume += ['', '## Skills and languages', '']
     skills = cv.one(cls('cv-skills'))
@@ -96,7 +96,7 @@ def export():
 
     guide = f'''# {name}
 
-> Staff Software Engineer and mentor based in Paris, France. Preferred name: Sasha. Python, AI, developer experience, machine learning and infrastructure.
+> Staff Software Engineer and mentor based in Paris, France. Preferred name: Sasha; Alex is also acceptable in English and French. Python, AI, developer experience, machine learning and infrastructure.
 
 Base URL: {BASE}
 
@@ -115,7 +115,7 @@ Public professional profile, projects, work preferences and CV. The Markdown pag
     person = {
         '@context': 'https://schema.org', '@type': 'Person', '@id': BASE + '#person',
         'name': name, 'givenName': 'Aleksandr', 'familyName': 'Kushnarev',
-        'alternateName': 'Sasha Kushnarev', 'pronouns': 'he/his', 'url': BASE,
+        'alternateName': ['Sasha Kushnarev', 'Alex Kushnarev'], 'pronouns': 'he/his', 'url': BASE,
         'jobTitle': 'Staff Software Engineer', 'email': email,
         'description': summary + ' ' + ' '.join(value for _, value in preferences),
         'homeLocation': {'@type': 'Place', 'name': 'Paris, France'},

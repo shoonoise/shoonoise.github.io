@@ -32,6 +32,18 @@
   --focus:#315c3d;
 }
 
+@media (prefers-color-scheme: light) {
+:root:not([data-theme]) {
+  color-scheme:light;
+  --bg:#f7f8f6;
+  --text:#18251c;
+  --muted:#536157;
+  --accent:#315c3d;
+  --line:#cbd4cc;
+  --focus:#315c3d;
+}
+}
+
 * {
   box-sizing:border-box;
 }
@@ -63,7 +75,7 @@ a:hover {
   color:var(--text);
 }
 
-a:focus-visible,button:focus-visible {
+a:focus-visible,button:focus-visible,select:focus-visible {
   outline:2px solid var(--focus);
   outline-offset:6px;
 }
@@ -124,6 +136,8 @@ h3 {
 }
 
 .theme-toggle {
+  font:inherit;
+  cursor:pointer;
   border:0;
   background:transparent;
   color:var(--text);
@@ -586,6 +600,15 @@ h3 {
     #6b437d 27%, #31566d 36%, #74603b 44%,
     #273a40 49%, #69576d 52%, #354e77 57%,
     #7c4665 67%, #3c634b 77%, #344b4d 88%, #28433b 100%);
+}
+@media (prefers-color-scheme: light) {
+:root:not([data-theme]) {
+  --chrome-ink: linear-gradient(110deg,
+    #28433b 0%, #53606a 9%, #293846 17%,
+    #6b437d 27%, #31566d 36%, #74603b 44%,
+    #273a40 49%, #69576d 52%, #354e77 57%,
+    #7c4665 67%, #3c634b 77%, #344b4d 88%, #28433b 100%);
+}
 }
 @keyframes chrome-sheen {
   from { background-position: 100% 50%; }
