@@ -71,7 +71,7 @@ Cyprus
 
 AI Research & Development
 
-- Led the design and implementation of ML infrastructure, including pipelines, frameworks, visualization tools and data mining systems.
+- Led the design and implementation of ML infrastructure, including frameworks, visualization tools, and ETL pipelines for data transformation and enrichment.
 - Guided technical decisions to align architecture with project objectives and long-term needs.
 - Conducted ML experiments to evaluate hypotheses.
 
