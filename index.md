@@ -2,9 +2,9 @@
 
 Preferred name: Sasha. Alex is also acceptable in English and French. Pronouns: he/his.
 
-I’m a staff software engineer interested in distributed systems and applied AI.
+I’m a staff software engineer with a background in platform and infrastructure engineering.
 
-I’ve spent 15+ years in software engineering, primarily working on platforms and infrastructure, with experience in product development as well. I’m currently focused on building AI systems and helping engineering teams adopt AI.
+I’ve spent 15+ years in software engineering, including work on product development. I’m currently focused on building AI systems and helping engineering teams adopt AI.
 
 I value owning work end to end, having the autonomy to decide how to approach it, and working directly with people across teams. I’m drawn to roles where I can stay hands-on, help shape technical decisions, and give other engineers the support and room to grow.
 
@@ -30,7 +30,7 @@ Hivebrite · 2025–present
 
 ### Workflow automation
 
-Execution agent and backend for complex, multi-step workflows that automate community back-office tasks.
+An event-driven automation engine built on Temporal. Customers use it to automate community management tasks through multi-step workflows.
 
 Hivebrite · 2025–present
 
@@ -42,9 +42,18 @@ Zeta Global · 2022–2025
 
 ### ML platform system design
 
-Led the design and implementation of ML infrastructure, including frameworks, visualization tools, and ETL pipelines for data transformation and enrichment.
+Led the design and development of a machine learning workbench. The end-to-end pipeline design covered data collection and transformation, model training, and model serving.
 
 Wargaming · 2020–2022
+
+### Network access management
+
+Built an internal system that managed employee access to the corporate network and controlled which services could communicate within Yandex’s data centers.
+
+Yandex · 2014–2018
+
+Speaker at Yandex Next Hop 2018. [Watch my talk: Firewall at Yandex](https://youtu.be/EM2HwYBcNzk).
+Recording in Russian. How Yandex evolved employee access control and data-centre isolation, moving to host-based filtering and automated firewall-rule management.
 
 ### [ADVNTR](https://advntr.space)
 
@@ -63,13 +72,6 @@ Live
 An AI-assisted household food workspace for pantry, recipes, meals, and shopping.
 
 In progress
-
-## Highlights and speaking
-
-- Lead Temporal adoption across teams through technical support, best practices, and tech talks.
-- Led ML infrastructure design and implementation in Wargaming’s AI Research & Development team.
-- Speaker at Yandex Next Hop 2018. [Watch my talk: Firewall at Yandex](https://youtu.be/EM2HwYBcNzk). Recording in Russian. How Yandex evolved employee access control and data-centre isolation, moving to host-based filtering and automated firewall-rule management.
-- Designed and delivered Python training for QA specialists at Moscow Exchange.
 
 ## Links
 

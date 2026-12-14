@@ -285,7 +285,7 @@ h3 {
   color:var(--accent);
 }
 
-.lead,.summary,.project h3,.project p:not(.technology),.highlights,
+.lead,.summary,.project h3,.project p:not(.technology),
 .cv-title,.cv-summary,.cv-role-heading h3,.cv-role > ul,.work-preferences dd {
   font-family:var(--reading-font);
 }
@@ -393,31 +393,19 @@ h3 {
   font-variant-numeric:tabular-nums;
 }
 
+.project-talk {
+  margin-top:14px;
+}
+
+.project .talk-summary {
+  margin-top:6px;
+  color:var(--muted);
+  font-size:16px;
+}
+
 .more-link {
   display:inline-block;
   margin-top:20px;
-}
-
-.highlights {
-  margin:24px 0 0;
-  padding:16px 0 0;
-  list-style:none;
-  border-top:1px solid var(--line);
-  font-size:18px;
-  line-height:1.6;
-}
-
-.highlights li {
-  position:relative;
-  padding-left:26px;
-  margin-top:10px;
-}
-
-.highlights li::before {
-  content:"-";
-  position:absolute;
-  left:0;
-  color:var(--accent);
 }
 
 .link-list {
@@ -563,13 +551,6 @@ h3 {
   .project .technology {
     font-size:13px;
     margin-top:10px;
-  }
-  .highlights {
-    font-size:17px;
-  }
-  .highlights li {
-    padding-left:22px;
-    margin-top:14px;
   }
   .link-list {
     font-size:14px;
@@ -743,7 +724,6 @@ h3 {
   .with-tip:not([data-dismissed]):not([data-tooltip-enabled="false"]):hover > .tip-content { display: block; }
 }
 .with-tip[data-tooltip-enabled="false"] .tip-trigger { cursor: inherit; text-decoration: none; }
-.talk-summary { margin-top: 8px; color: var(--muted); font-size: 16px; line-height: 1.6; }
 .language-notice { width: min(560px, calc(100% - 40px)); max-height: calc(100% - 64px); padding: 32px; border: 1px solid var(--line); border-radius: 4px; background: var(--bg); color: var(--text); }
 .language-notice::backdrop { background: rgb(0 0 0 / 65%); }
 .language-notice h2 { font-size: 25px; line-height: 1.4; }
