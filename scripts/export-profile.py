@@ -118,7 +118,10 @@ def markdown_pages(home, cv, name, email, language, translations):
     copy = MARKDOWN_COPY['en'] if language == 'en' else {**translations, **MARKDOWN_COPY[language]}
     profile_url = BASE + ('index.md' if language == 'en' else f'?lang={language}')
     resume_url = BASE + ('cv/index.md' if language == 'en' else f'cv/?lang={language}')
-    profile = [f'# {name}', '', copy['identity'], '', text(home.one(cls('lead'))), '', text(home.one(cls('summary'))), '', '## ' + copy['preferences'], '']
+    profile = [f'# {name}', '', copy['identity'], '', text(home.one(cls('lead'))), '']
+    for paragraph in home.one(cls('summary')).all(tag('p')):
+        profile += [text(paragraph), '']
+    profile += ['## ' + copy['preferences'], '']
     profile += [f'- **{label}:** {value}' for label, value in work_preferences(home)]
     profile += ['', copy['work_notes'], '', '## ' + copy['project_heading'], '', copy['project_dates'], '']
     for project in home.all(cls('project')):
@@ -165,11 +168,11 @@ def export():
     home = Page(sources['index.html']).root
     cv = Page(sources['cv/index.html']).root
     name = text(home.one(tag('h1'))).rstrip('.')
-    summary = text(home.one(cls('summary')))
+    summary = ' '.join(text(paragraph) for paragraph in home.one(cls('summary')).all(tag('p')))
     email = home.one(lambda node: node.attrs.get('href', '').startswith('mailto:')).attrs['href'].removeprefix('mailto:')
     guide = f'''# {name}
 
-> Staff Software Engineer and mentor based in Paris, France. Preferred name: Sasha; Alex is also acceptable in English and French. Experience in platform and infrastructure development, workflow automation, and internal tooling.
+> Staff Software Engineer and mentor based in Paris, France. Goes by Sasha. Alex also works in English and French. Experience in platforms, infrastructure, and product development. Currently focused on building AI systems and helping engineering teams adopt AI.
 
 Base URL: {BASE}
 
