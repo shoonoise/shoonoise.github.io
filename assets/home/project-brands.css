@@ -1,0 +1,132 @@
+/* The open font licenses live alongside the self-hosted subsets. */
+@font-face {
+  font-family: "Archivo Narrow";
+  src: url("./fonts/projects/archivo-narrow-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Inter;
+  src: url("./fonts/projects/inter-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("./fonts/projects/space-grotesk-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("./fonts/projects/dm-sans-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Roboto Condensed";
+  src: url("./fonts/projects/roboto-condensed-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Roboto Condensed";
+  src: url("./fonts/projects/roboto-condensed-cyrillic-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+.project[data-project] {
+  --project-ink: var(--project-dark);
+}
+
+:root[data-theme="light"] .project[data-project] {
+  --project-ink: var(--project-light);
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) .project[data-project] {
+    --project-ink: var(--project-light);
+  }
+}
+
+.project[data-project] h3 {
+  color: var(--project-ink);
+  font-family: var(--project-font, system-ui), system-ui, sans-serif;
+  font-weight: 700;
+  letter-spacing: -.025em;
+}
+
+.project[data-project] h3 a {
+  color: inherit;
+  --chrome-ink: linear-gradient(110deg, var(--project-ink) 25%, var(--text) 50%, var(--project-ink) 75%);
+}
+
+.project:is([data-project="hivebrite-agent"], [data-project="hivebrite-workflows"]) {
+  --project-font: "DM Sans";
+}
+
+.project[data-project="hivebrite-agent"] {
+  --project-dark: #b1a3ff;
+  --project-light: #4733ff;
+}
+
+.project[data-project="hivebrite-workflows"] {
+  --project-dark: #ff839d;
+  --project-light: #a51f49;
+}
+
+.project[data-project="zeta-clean-room"] {
+  --project-dark: #81baff;
+  --project-light: #1458bc;
+}
+
+.project[data-project="wargaming-ml"] {
+  --project-font: "Roboto Condensed";
+  --project-dark: #ff6463;
+  --project-light: #be1831;
+}
+
+.project[data-project="advntr"] {
+  --project-font: "Archivo Narrow";
+  --project-dark: #e65d1a;
+  --project-light: #ac3d0a;
+}
+
+.project[data-project="advntr"] h3 {
+  font-size: clamp(1.375rem, 2vw, 1.625rem);
+  letter-spacing: .06em;
+}
+
+.project[data-project="poster-studio"] {
+  --project-font: Inter;
+  --project-dark: #d6ff3f;
+  --project-light: #476000;
+}
+
+.project[data-project="poster-studio"] h3 {
+  font-size: clamp(1rem, 1.55vw, 1.25rem);
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.project[data-project="kitchenos"] {
+  --project-font: "Space Grotesk";
+  --project-dark: #c9f26c;
+  --project-light: #255b45;
+}
+
+@media (forced-colors: active) {
+  .project[data-project] h3 { color: CanvasText; }
+  .project[data-project] h3 a { color: LinkText; }
+}
+
+@media print {
+  .project[data-project] h3 { color: var(--text); }
+}
