@@ -2,7 +2,7 @@
 
 Preferred name: Sasha. Alex is also acceptable in English and French. Pronouns: he/his.
 
-I’m a staff software engineer. I build distributed systems and work on practical AI.
+I’m a staff software engineer interested in distributed systems and applied AI.
 
 I’ve spent 15+ years in software engineering, from system design to production operations. I specialize in Python and focus on autonomous agents, LLM-enabled automation, and better tools for engineers. I mentor engineers at work and outside it.
 
