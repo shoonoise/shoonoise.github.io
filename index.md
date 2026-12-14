@@ -48,7 +48,7 @@ Wargaming · 2020–2022
 
 ### Network access management
 
-Built an internal system that managed employee access to the corporate network and controlled which services could communicate within Yandex’s data centers.
+I took ownership of the existing system that controlled which services could communicate within Yandex’s data centers, and continued developing it.
 
 Yandex · 2014–2018
 
@@ -76,7 +76,7 @@ In progress
 
 Yandex Next Hop · 2018 · Conference speaker
 
-I presented how Yandex managed employee network access and isolated services across its data centers. Recording in Russian.
+I presented how Yandex isolated services within its data centers and managed employee network access. Recording in Russian.
 
 ## Links
 
