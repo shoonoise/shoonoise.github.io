@@ -169,7 +169,7 @@ def export():
     email = home.one(lambda node: node.attrs.get('href', '').startswith('mailto:')).attrs['href'].removeprefix('mailto:')
     guide = f'''# {name}
 
-> Staff Software Engineer and mentor based in Paris, France. Preferred name: Sasha; Alex is also acceptable in English and French. Python, AI, developer experience, machine learning and infrastructure.
+> Staff Software Engineer and mentor based in Paris, France. Preferred name: Sasha; Alex is also acceptable in English and French. Experience in platform and infrastructure development, workflow automation, and internal tooling.
 
 Base URL: {BASE}
 

@@ -4,7 +4,7 @@ Preferred name: Sasha. Alex is also acceptable in English and French. Pronouns: 
 
 I’m a staff software engineer interested in distributed systems and applied AI.
 
-I’ve spent 15+ years in software engineering, from system design to production operations. I specialize in Python and focus on autonomous agents, LLM-enabled automation, and better tools for engineers. I mentor engineers at work and outside it.
+I’ve spent 15+ years in software engineering, from system design to production operations. My experience includes platform and infrastructure development, workflow automation, and internal tooling for engineering teams. I mentor engineers at work and outside it.
 
 ## Work preferences
 
