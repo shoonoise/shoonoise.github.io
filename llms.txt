@@ -1,6 +1,6 @@
 # Aleksandr Kushnarev
 
-> Staff Software Engineer and mentor based in Paris, France. Preferred name: Sasha; Alex is also acceptable in English and French. Experience in platform and infrastructure development, workflow automation, and internal tooling.
+> Staff Software Engineer and mentor based in Paris, France. Goes by Sasha. Alex also works in English and French. Experience in platforms, infrastructure, and product development. Currently focused on building AI systems and helping engineering teams adopt AI.
 
 Base URL: https://shoonoise.github.io/
 

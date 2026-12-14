@@ -4,7 +4,9 @@ Preferred name: Sasha. Alex is also acceptable in English and French. Pronouns: 
 
 I’m a staff software engineer interested in distributed systems and applied AI.
 
-I’ve spent 15+ years in software engineering, from system design to production operations. My experience includes platform and infrastructure development, workflow automation, and internal tooling for engineering teams. I mentor engineers at work and outside it.
+I’ve spent 15+ years in software engineering, primarily working on platforms and infrastructure, with experience in product development as well. I’m currently focused on building AI systems and helping engineering teams adopt AI.
+
+I value owning work end to end, having the autonomy to decide how to approach it, and working directly with people across teams. I’m drawn to roles where I can stay hands-on, help shape technical decisions, and give other engineers the support and room to grow.
 
 ## Work preferences
 

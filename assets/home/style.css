@@ -306,6 +306,10 @@ h3 {
   text-wrap:pretty;
 }
 
+.summary p + p {
+  margin-top:.85em;
+}
+
 .cv-link {
   margin-top:24px;
 }
