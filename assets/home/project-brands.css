@@ -63,9 +63,14 @@
   letter-spacing: -.025em;
 }
 
-.project[data-project] h3 a {
+.project[data-project] h3 a,
+.project[data-project] .project-talk a {
   color: inherit;
   --chrome-ink: linear-gradient(110deg, var(--project-ink) 25%, var(--text) 50%, var(--project-ink) 75%);
+}
+
+.project[data-project] .project-talk a {
+  color: var(--project-ink);
 }
 
 .project:is([data-project="hivebrite-agent"], [data-project="hivebrite-workflows"]) {
@@ -91,6 +96,11 @@
   --project-font: "Roboto Condensed";
   --project-dark: #ff6463;
   --project-light: #be1831;
+}
+
+.project[data-project="yandex-network"] {
+  --project-dark: #ffc940;
+  --project-light: #795000;
 }
 
 .project[data-project="advntr"] {
@@ -124,7 +134,8 @@
 
 @media (forced-colors: active) {
   .project[data-project] h3 { color: CanvasText; }
-  .project[data-project] h3 a { color: LinkText; }
+  .project[data-project] h3 a,
+  .project[data-project] .project-talk a { color: LinkText; }
 }
 
 @media print {

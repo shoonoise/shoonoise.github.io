@@ -56,7 +56,6 @@ MARKDOWN_COPY = {
         'work_notes': 'French proficiency: A2, learning; not yet ready for a French-only work environment. The current job search considers only companies based outside Russia.',
         'project_heading': 'Selected and personal projects',
         'project_dates': 'Employer-project years reflect the CV role periods, rather than verified project-specific start and end dates.',
-        'nav.highlights': 'Highlights and speaking',
         'nav.links': 'Links',
         'nav.cv': 'Full CV',
         'links.email': 'Email',
@@ -128,21 +127,18 @@ def markdown_pages(home, cv, name, email, language, translations):
         heading = project.one(tag('h3'))
         links = heading.all(tag('a'))
         title = f'[{text(heading)}]({urljoin(BASE, links[0].attrs["href"])})' if links else text(heading)
-        paragraphs = project.all(tag('p'))
-        metadata = paragraphs[-1]
+        metadata = project.one(cls('technology'))
         company = metadata.text().strip()
         years = metadata.all(cls('project-year'))
         if years:
             company = re.sub(re.escape(text(years[0])) + r'\s*$', '', company).strip() + ' · ' + text(years[0])
-        profile += [f'### {title}', '', text(paragraphs[0]), '', company, '']
-    profile += ['## ' + copy['nav.highlights'], '']
-    for item in home.one(cls('highlights')).all(tag('li')):
-        links = item.all(tag('a'))
-        if links:
-            speaker = text(item.one(lambda node: node.attrs.get('data-i18n') == 'talk.speaker'))
-            profile += [f'- {speaker} [{text(links[0])}]({urljoin(BASE, links[0].attrs["href"])}). ' + text(item.one(cls('talk-summary')))]
-        else: profile += ['- ' + text(item)]
-    profile += ['', '## ' + copy['nav.links'], '', f'- [{copy["nav.cv"]}]({resume_url})', '- [GitHub](https://github.com/shoonoise)', '- [LinkedIn](https://www.linkedin.com/in/alexander-kushnarev)', f'- [{copy["links.email"]}: {email}](mailto:{email})', '']
+        profile += [f'### {title}', '', text(project.one(tag('p'))), '', company, '']
+        for talk in project.all(cls('project-talk')):
+            speaker = text(talk.one(tag('strong')))
+            link = talk.one(tag('a'))
+            profile += [f'{speaker} [{text(link)}]({urljoin(BASE, link.attrs["href"])}).',
+                        text(talk.one(cls('talk-summary'))), '']
+    profile += ['## ' + copy['nav.links'], '', f'- [{copy["nav.cv"]}]({resume_url})', '- [GitHub](https://github.com/shoonoise)', '- [LinkedIn](https://www.linkedin.com/in/alexander-kushnarev)', f'- [{copy["links.email"]}: {email}](mailto:{email})', '']
 
     resume = [f'# {name}', '', copy['identity'], '', text(cv.one(cls('cv-title'))), '', f'{copy["paris"]} · [{email}](mailto:{email})', '', '## ' + copy['nav.summary'], '']
     resume += [text(p) for p in cv.one(cls('cv-summary')).all(tag('p'))]
@@ -168,7 +164,7 @@ def export():
     home = Page(sources['index.html']).root
     cv = Page(sources['cv/index.html']).root
     name = text(home.one(tag('h1'))).rstrip('.')
-    summary = ' '.join(text(paragraph) for paragraph in home.one(cls('summary')).all(tag('p')))
+    summary = ' '.join(text(paragraph) for paragraph in [home.one(cls('lead')), *home.one(cls('summary')).all(tag('p'))])
     email = home.one(lambda node: node.attrs.get('href', '').startswith('mailto:')).attrs['href'].removeprefix('mailto:')
     guide = f'''# {name}
 
@@ -196,7 +192,7 @@ Public professional profile, projects, work preferences and CV. The Markdown pag
         'description': summary + ' ' + ' '.join(value for _, value in work_preferences(home)),
         'homeLocation': {'@type': 'Place', 'name': 'Paris, France'},
         'sameAs': ['https://github.com/shoonoise', 'https://www.linkedin.com/in/alexander-kushnarev'],
-        'knowsAbout': ['AI engineering', 'Developer Experience', 'Machine Learning', 'Infrastructure', 'Python', 'Distributed Systems', 'Mentoring'],
+        'knowsAbout': ['AI engineering', 'Developer Experience', 'Machine Learning', 'Platform Engineering', 'Infrastructure', 'Python', 'Mentoring'],
         'knowsLanguage': [
             {'@type': 'Language', 'name': 'English', 'alternateName': 'en', 'description': 'Professional working language.'},
             {'@type': 'Language', 'name': 'Russian', 'alternateName': 'ru', 'description': 'Native language.'},
