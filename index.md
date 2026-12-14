@@ -42,7 +42,7 @@ Zeta Global · 2022–2025
 
 ### ML platform system design
 
-Led the design and implementation of ML infrastructure: pipelines, frameworks, visualization tools, and data mining systems.
+Led the design and implementation of ML infrastructure, including frameworks, visualization tools, and ETL pipelines for data transformation and enrichment.
 
 Wargaming · 2020–2022
 
