@@ -285,7 +285,7 @@ h3 {
   color:var(--accent);
 }
 
-.lead,.summary,.project h3,.project p:not(.technology),
+.lead,.summary,.project h3,.project p:not(.technology),.talk-entry h3,.talk-summary,
 .cv-title,.cv-summary,.cv-role-heading h3,.cv-role > ul,.work-preferences dd {
   font-family:var(--reading-font);
 }
@@ -375,14 +375,14 @@ h3 {
   padding-block:20px;
 }
 
-.project h3 {
+.project h3,.talk-entry h3 {
   font-size:clamp(1.1875rem,1.75vw,1.5rem);
   line-height:1.24;
   overflow-wrap:anywhere;
   text-wrap:balance;
 }
 
-.project p {
+.project p,.talk-summary {
   font-size:18px;
   line-height:1.55;
 }
@@ -393,14 +393,18 @@ h3 {
   font-variant-numeric:tabular-nums;
 }
 
-.project-talk {
-  margin-top:14px;
+.talk-entry {
+  display:grid;
+  gap:6px;
+  margin-top:24px;
 }
 
-.project .talk-summary {
-  margin-top:6px;
+.talk-details,.talk-summary em {
   color:var(--muted);
-  font-size:16px;
+}
+
+.talk-details {
+  font-size:13px;
 }
 
 .more-link {
