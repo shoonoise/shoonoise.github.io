@@ -133,11 +133,12 @@ def markdown_pages(home, cv, name, email, language, translations):
         if years:
             company = re.sub(re.escape(text(years[0])) + r'\s*$', '', company).strip() + ' · ' + text(years[0])
         profile += [f'### {title}', '', text(project.one(tag('p'))), '', company, '']
-        for talk in project.all(cls('project-talk')):
-            speaker = text(talk.one(tag('strong')))
-            link = talk.one(tag('a'))
-            profile += [f'{speaker} [{text(link)}]({urljoin(BASE, link.attrs["href"])}).',
-                        text(talk.one(cls('talk-summary'))), '']
+    talks = home.one(lambda node: node.attrs.get('id') == 'talks')
+    profile += ['## ' + text(talks.one(tag('h2'))), '']
+    for talk in talks.all(cls('talk-entry')):
+        link = talk.one(tag('a'))
+        profile += [f'### [{text(link)}]({urljoin(BASE, link.attrs["href"])})', '',
+                    text(talk.one(cls('talk-details'))), '', text(talk.one(cls('talk-summary'))), '']
     profile += ['## ' + copy['nav.links'], '', f'- [{copy["nav.cv"]}]({resume_url})', '- [GitHub](https://github.com/shoonoise)', '- [LinkedIn](https://www.linkedin.com/in/alexander-kushnarev)', f'- [{copy["links.email"]}: {email}](mailto:{email})', '']
 
     resume = [f'# {name}', '', copy['identity'], '', text(cv.one(cls('cv-title'))), '', f'{copy["paris"]} · [{email}](mailto:{email})', '', '## ' + copy['nav.summary'], '']

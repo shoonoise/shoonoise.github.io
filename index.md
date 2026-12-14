@@ -52,9 +52,6 @@ Built an internal system that managed employee access to the corporate network a
 
 Yandex · 2014–2018
 
-Speaker at Yandex Next Hop 2018. [Watch my talk: Firewall at Yandex](https://youtu.be/EM2HwYBcNzk).
-Recording in Russian. How Yandex evolved employee access control and data-centre isolation, moving to host-based filtering and automated firewall-rule management.
-
 ### [ADVNTR](https://advntr.space)
 
 Turn cycling and hiking GPS tracks into designed trip posters, privately in your browser. Best on desktop. Some features may be limited on phones.
@@ -72,6 +69,14 @@ Live
 An AI-assisted household food workspace for pantry, recipes, meals, and shopping.
 
 In progress
+
+## Talks
+
+### [Firewall at Yandex](https://youtu.be/EM2HwYBcNzk)
+
+Yandex Next Hop · 2018 · Conference speaker
+
+I presented how Yandex managed employee network access and isolated services across its data centers. Recording in Russian.
 
 ## Links
 
