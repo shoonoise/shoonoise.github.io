@@ -95,19 +95,29 @@ function initializeLanguage() {
       if (event.target === modal && (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom)) modal.close();
     });
   }
-  for (const tooltip of document.querySelectorAll('.with-tip')) {
-    tooltip.addEventListener('mouseleave', () => {
-      if (!tooltip.matches(':focus-within')) delete tooltip.dataset.dismissed;
+  const tooltips = document.querySelectorAll('.with-tip');
+  for (const tooltip of tooltips) {
+    const trigger = tooltip.querySelector('.tip-trigger');
+    trigger.addEventListener('click', () => {
+      if (trigger.tabIndex < 0) return;
+      delete tooltip.dataset.dismissed;
+      trigger.focus({ preventScroll: true });
     });
-    tooltip.addEventListener('focusout', event => {
-      if (!tooltip.contains(event.relatedTarget)) delete tooltip.dataset.dismissed;
+    tooltip.addEventListener('focusin', () => {
+      delete tooltip.dataset.dismissed;
+    });
+    tooltip.addEventListener('pointerenter', event => {
+      if (event.pointerType === 'mouse' && !tooltip.matches(':focus-within')) delete tooltip.dataset.dismissed;
     });
   }
-  document.addEventListener('keydown', event => {
-    if (event.key !== 'Escape') return;
-    for (const tooltip of document.querySelectorAll('.with-tip')) {
-      if (tooltip.matches(':hover, :focus-within')) tooltip.dataset.dismissed = 'true';
+  const dismissTooltips = target => {
+    for (const tooltip of tooltips) {
+      if (!tooltip.contains(target) && tooltip.matches(':hover, :focus-within')) tooltip.dataset.dismissed = 'true';
     }
+  };
+  document.addEventListener('pointerdown', event => dismissTooltips(event.target), { capture: true });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') dismissTooltips(null);
   });
   selectLanguage(resolveLanguage({
     query: new URLSearchParams(location.search).get('lang'),
