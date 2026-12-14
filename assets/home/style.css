@@ -738,7 +738,10 @@ h3 {
 .with-tip { position: relative; display: inline; }
 .tip-trigger { cursor: help; text-decoration: underline dotted; text-underline-offset: 4px; }
 .tip-content { display: none; position: absolute; z-index: 20; left: 0; top: calc(100% + 10px); width: max-content; max-width: min(320px, 70vw); padding: 14px 16px; border: 1px solid var(--line); background: var(--bg); color: var(--text); font-size: 14px; font-weight: 400; line-height: 1.6; text-decoration: none; }
-.with-tip:not([data-dismissed]):not([data-tooltip-enabled="false"]):is(:hover, :focus-within) > .tip-content { display: block; }
+.with-tip:not([data-dismissed]):not([data-tooltip-enabled="false"]):focus-within > .tip-content { display: block; }
+@media (hover: hover) {
+  .with-tip:not([data-dismissed]):not([data-tooltip-enabled="false"]):hover > .tip-content { display: block; }
+}
 .with-tip[data-tooltip-enabled="false"] .tip-trigger { cursor: inherit; text-decoration: none; }
 .talk-summary { margin-top: 8px; color: var(--muted); font-size: 16px; line-height: 1.6; }
 .language-notice { width: min(560px, calc(100% - 40px)); max-height: calc(100% - 64px); padding: 32px; border: 1px solid var(--line); border-radius: 4px; background: var(--bg); color: var(--text); }
