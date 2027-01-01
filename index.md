@@ -2,17 +2,19 @@
 
 Preferred name: Sasha. Alex is also acceptable in English and French. Pronouns: he/his.
 
-I’m a staff software engineer with a background in platform and infrastructure engineering.
+I’m a staff software engineer who enjoys building complex systems and making them work reliably in the real world.
 
-I’ve spent 15+ years in software engineering, including work on product development. I’m currently focused on building AI systems and helping engineering teams adopt AI.
+Over the past 15+ years, I’ve worked across infrastructure, platform engineering, and product development. I’m currently focused on building AI systems and helping engineering teams adopt AI.
 
-I value owning work end to end, having the autonomy to decide how to approach it, and working directly with people across teams. I’m drawn to roles where I can stay hands-on, help shape technical decisions, and give other engineers the support and room to grow.
+I enjoy taking ownership of problems, not just their implementation — from figuring out what needs to be built to making sure it works in production. I value autonomy, open technical discussions, and working directly with people across teams.
+
+I’m drawn to roles where I can stay hands-on, help shape technical direction, and create an environment where other engineers can do their best work and grow.
 
 ## Work preferences
 
 - **Location:** Paris, France. Authorized to work in France.
-- **Work setup:** Hybrid, or remote with an established remote culture. Fully on-site is possible, but less preferred.
-- **Working language:** English. French (A2, learning)
+- **Work setup:** Hybrid, or remote with an established remote culture. Open to working fully on-site, although it’s not my preference.
+- **Working language:** English. Currently learning French (A2).
 - **Contract:** CDI only. EOR employment is welcome.
 - **Domains:** AI · DevEx · ML · Infrastructure
 
